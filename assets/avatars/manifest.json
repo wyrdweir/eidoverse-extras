@@ -1,0 +1,85 @@
+{
+  "schema": 2,
+  "domain": "avatars",
+  "root": "assets/avatars",
+  "description": "VRM avatars and preview thumbnails",
+  "count": 15,
+  "bytes": 167680510,
+  "files": [
+    {
+      "path": "aletheia.vrm",
+      "bytes": 30976184,
+      "ext": ".vrm"
+    },
+    {
+      "path": "aletheia_preview.jpg",
+      "bytes": 39454,
+      "ext": ".jpg"
+    },
+    {
+      "path": "aporia.vrm",
+      "bytes": 29971076,
+      "ext": ".vrm"
+    },
+    {
+      "path": "aporia_preview.jpg",
+      "bytes": 42785,
+      "ext": ".jpg"
+    },
+    {
+      "path": "claude.vrm",
+      "bytes": 848636,
+      "ext": ".vrm"
+    },
+    {
+      "path": "claude_preview.jpg",
+      "bytes": 29698,
+      "ext": ".jpg"
+    },
+    {
+      "path": "claude_robot.joints.json",
+      "bytes": 18694,
+      "ext": ".json"
+    },
+    {
+      "path": "claude_robot.vrm",
+      "bytes": 38561864,
+      "ext": ".vrm"
+    },
+    {
+      "path": "claude_robot_2k.vrm",
+      "bytes": 20852556,
+      "ext": ".vrm"
+    },
+    {
+      "path": "claude_robot_preview.jpg",
+      "bytes": 32263,
+      "ext": ".jpg"
+    },
+    {
+      "path": "claude_suit.vrm",
+      "bytes": 10595332,
+      "ext": ".vrm"
+    },
+    {
+      "path": "claude_suit_preview.jpg",
+      "bytes": 21396,
+      "ext": ".jpg"
+    },
+    {
+      "path": "claude_suit_wardrobe.vrm",
+      "bytes": 35444376,
+      "ext": ".vrm"
+    },
+    {
+      "path": "claude_suit_wardrobe_preview.jpg",
+      "bytes": 169805,
+      "ext": ".jpg"
+    },
+    {
+      "path": "claude_suit_wardrobe_preview_tuta.jpg",
+      "bytes": 76391,
+      "ext": ".jpg"
+    }
+  ]
+}

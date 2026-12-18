@@ -1,0 +1,356 @@
+{
+  "schema": 2,
+  "domain": "animations",
+  "root": "assets/animations",
+  "description": "VRMA humanoid locomotion, sitting, gesture, and emote clips",
+  "count": 68,
+  "bytes": 150418758,
+  "categories": [
+    "ska-band"
+  ],
+  "files": [
+    {
+      "path": "ask_me.vrma",
+      "bytes": 207624,
+      "ext": ".vrma"
+    },
+    {
+      "path": "ask_me_hold.vrma",
+      "bytes": 373484,
+      "ext": ".vrma"
+    },
+    {
+      "path": "bow_thanks.vrma",
+      "bytes": 258932,
+      "ext": ".vrma"
+    },
+    {
+      "path": "cheer.vrma",
+      "bytes": 1980240,
+      "ext": ".vrma"
+    },
+    {
+      "path": "chorus_sway.vrma",
+      "bytes": 289816,
+      "ext": ".vrma"
+    },
+    {
+      "path": "climbLadder.vrma",
+      "bytes": 1937728,
+      "ext": ".vrma"
+    },
+    {
+      "path": "climbLedge.vrma",
+      "bytes": 2001124,
+      "ext": ".vrma"
+    },
+    {
+      "path": "climbWallDown.vrma",
+      "bytes": 1962704,
+      "ext": ".vrma"
+    },
+    {
+      "path": "climbWallUp.vrma",
+      "bytes": 1962704,
+      "ext": ".vrma"
+    },
+    {
+      "path": "crazy.vrma",
+      "bytes": 2024892,
+      "ext": ".vrma"
+    },
+    {
+      "path": "dance.vrma",
+      "bytes": 2187752,
+      "ext": ".vrma"
+    },
+    {
+      "path": "dark_groove.vrma",
+      "bytes": 373440,
+      "ext": ".vrma"
+    },
+    {
+      "path": "fallIdle.vrma",
+      "bytes": 1936084,
+      "ext": ".vrma"
+    },
+    {
+      "path": "fallLand.vrma",
+      "bytes": 1943584,
+      "ext": ".vrma"
+    },
+    {
+      "path": "fence_hands.vrma",
+      "bytes": 166164,
+      "ext": ".vrma"
+    },
+    {
+      "path": "fence_hands_hold.vrma",
+      "bytes": 373412,
+      "ext": ".vrma"
+    },
+    {
+      "path": "fist.vrma",
+      "bytes": 1972232,
+      "ext": ".vrma"
+    },
+    {
+      "path": "hand_to_heart.vrma",
+      "bytes": 196744,
+      "ext": ".vrma"
+    },
+    {
+      "path": "hand_to_heart_hold.vrma",
+      "bytes": 289860,
+      "ext": ".vrma"
+    },
+    {
+      "path": "head_bow.vrma",
+      "bytes": 227740,
+      "ext": ".vrma"
+    },
+    {
+      "path": "head_bow_hold.vrma",
+      "bytes": 289804,
+      "ext": ".vrma"
+    },
+    {
+      "path": "idle.vrma",
+      "bytes": 2042700,
+      "ext": ".vrma"
+    },
+    {
+      "path": "jump.vrma",
+      "bytes": 1960216,
+      "ext": ".vrma"
+    },
+    {
+      "path": "look_up.vrma",
+      "bytes": 207616,
+      "ext": ".vrma"
+    },
+    {
+      "path": "look_up_hold.vrma",
+      "bytes": 373456,
+      "ext": ".vrma"
+    },
+    {
+      "path": "look_up_sky.vrma",
+      "bytes": 227776,
+      "ext": ".vrma"
+    },
+    {
+      "path": "look_up_sky_hold.vrma",
+      "bytes": 289840,
+      "ext": ".vrma"
+    },
+    {
+      "path": "not_that.vrma",
+      "bytes": 124656,
+      "ext": ".vrma"
+    },
+    {
+      "path": "not_that_mirror.vrma",
+      "bytes": 124652,
+      "ext": ".vrma"
+    },
+    {
+      "path": "phone_raise.vrma",
+      "bytes": 165524,
+      "ext": ".vrma"
+    },
+    {
+      "path": "phone_raise_hold.vrma",
+      "bytes": 289840,
+      "ext": ".vrma"
+    },
+    {
+      "path": "phone_raise_mirror.vrma",
+      "bytes": 165516,
+      "ext": ".vrma"
+    },
+    {
+      "path": "phone_raise_mirror_hold.vrma",
+      "bytes": 289824,
+      "ext": ".vrma"
+    },
+    {
+      "path": "raise.vrma",
+      "bytes": 2005364,
+      "ext": ".vrma"
+    },
+    {
+      "path": "reach.vrma",
+      "bytes": 2004484,
+      "ext": ".vrma"
+    },
+    {
+      "path": "run.vrma",
+      "bytes": 1936564,
+      "ext": ".vrma"
+    },
+    {
+      "path": "salute.vrma",
+      "bytes": 1980764,
+      "ext": ".vrma"
+    },
+    {
+      "path": "salute_abort.vrma",
+      "bytes": 290612,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_gesture_a.vrma",
+      "bytes": 165536,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_gesture_a_mirror.vrma",
+      "bytes": 165524,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_gesture_b.vrma",
+      "bytes": 165552,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_low.vrma",
+      "bytes": 207608,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_low_mirror.vrma",
+      "bytes": 207600,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sing_open_arms.vrma",
+      "bytes": 289860,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sit_laying_on_ground.vrma",
+      "bytes": 1582408,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sit_to_stand.vrma",
+      "bytes": 1419432,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sitting_nervous_arm_rub_chair.vrma",
+      "bytes": 2081848,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sitting_normal_chair.vrma",
+      "bytes": 1516244,
+      "ext": ".vrma"
+    },
+    {
+      "path": "sitting_on_ground.vrma",
+      "bytes": 1594308,
+      "ext": ".vrma"
+    },
+    {
+      "path": "ska-band/README.md",
+      "bytes": 2178,
+      "ext": ".md",
+      "category": "ska-band"
+    },
+    {
+      "path": "ska-band/band_30fps.bin",
+      "bytes": 27542600,
+      "ext": ".bin",
+      "category": "ska-band"
+    },
+    {
+      "path": "ska-band/band_60fps.bin",
+      "bytes": 54987644,
+      "ext": ".bin",
+      "category": "ska-band"
+    },
+    {
+      "path": "stairsDown.vrma",
+      "bytes": 2293164,
+      "ext": ".vrma"
+    },
+    {
+      "path": "stairsRunDown.vrma",
+      "bytes": 1930608,
+      "ext": ".vrma"
+    },
+    {
+      "path": "stairsRunUp.vrma",
+      "bytes": 1934884,
+      "ext": ".vrma"
+    },
+    {
+      "path": "stairsUp.vrma",
+      "bytes": 1950176,
+      "ext": ".vrma"
+    },
+    {
+      "path": "stand_breathe.vrma",
+      "bytes": 289848,
+      "ext": ".vrma"
+    },
+    {
+      "path": "stand_to_sit.vrma",
+      "bytes": 1418608,
+      "ext": ".vrma"
+    },
+    {
+      "path": "still_breathe.vrma",
+      "bytes": 373476,
+      "ext": ".vrma"
+    },
+    {
+      "path": "talk.vrma",
+      "bytes": 2131780,
+      "ext": ".vrma"
+    },
+    {
+      "path": "turnLeft.vrma",
+      "bytes": 1941664,
+      "ext": ".vrma"
+    },
+    {
+      "path": "turnRight.vrma",
+      "bytes": 1943332,
+      "ext": ".vrma"
+    },
+    {
+      "path": "turn_it_down.vrma",
+      "bytes": 207624,
+      "ext": ".vrma"
+    },
+    {
+      "path": "turn_it_down_hold.vrma",
+      "bytes": 373428,
+      "ext": ".vrma"
+    },
+    {
+      "path": "vault.vrma",
+      "bytes": 1992720,
+      "ext": ".vrma"
+    },
+    {
+      "path": "walk.vrma",
+      "bytes": 1942512,
+      "ext": ".vrma"
+    },
+    {
+      "path": "wave_goodbye.vrma",
+      "bytes": 165568,
+      "ext": ".vrma"
+    },
+    {
+      "path": "wave_goodbye_mirror.vrma",
+      "bytes": 165556,
+      "ext": ".vrma"
+    }
+  ]
+}

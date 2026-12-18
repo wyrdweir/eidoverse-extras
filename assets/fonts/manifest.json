@@ -1,0 +1,180 @@
+{
+  "schema": 2,
+  "domain": "fonts",
+  "root": "assets/fonts",
+  "description": "TrueType fonts and OFL license texts",
+  "count": 34,
+  "bytes": 4596685,
+  "files": [
+    {
+      "path": "AlfaSlabOne-Regular.ttf",
+      "bytes": 97376,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Anton-Regular.ttf",
+      "bytes": 170812,
+      "ext": ".ttf"
+    },
+    {
+      "path": "ArchivoBlack-Regular.ttf",
+      "bytes": 90988,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Audiowide-Regular.ttf",
+      "bytes": 69916,
+      "ext": ".ttf"
+    },
+    {
+      "path": "BlackOpsOne-Regular.ttf",
+      "bytes": 166532,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Bungee-Regular.ttf",
+      "bytes": 118996,
+      "ext": ".ttf"
+    },
+    {
+      "path": "CaveatBrush-Regular.ttf",
+      "bytes": 295568,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Creepster-Regular.ttf",
+      "bytes": 62724,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Exo2.ttf",
+      "bytes": 303940,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Kalam-Bold.ttf",
+      "bytes": 460896,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Kalam-Regular.ttf",
+      "bytes": 427360,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Michroma-Regular.ttf",
+      "bytes": 64344,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Monoton-Regular.ttf",
+      "bytes": 51604,
+      "ext": ".ttf"
+    },
+    {
+      "path": "OFL-AlfaSlabOne.txt",
+      "bytes": 4430,
+      "ext": ".txt"
+    },
+    {
+      "path": "OFL-Anton.txt",
+      "bytes": 4391,
+      "ext": ".txt"
+    },
+    {
+      "path": "OFL-ArchivoBlack.txt",
+      "bytes": 4399,
+      "ext": ".txt"
+    },
+    {
+      "path": "OFL-Bungee.txt",
+      "bytes": 4380,
+      "ext": ".txt"
+    },
+    {
+      "path": "OFL-OldStandardTT.txt",
+      "bytes": 4373,
+      "ext": ".txt"
+    },
+    {
+      "path": "OFL-SpaceMono.txt",
+      "bytes": 4392,
+      "ext": ".txt"
+    },
+    {
+      "path": "OldStandard-Bold.ttf",
+      "bytes": 267128,
+      "ext": ".ttf"
+    },
+    {
+      "path": "OldStandard-Italic.ttf",
+      "bytes": 272692,
+      "ext": ".ttf"
+    },
+    {
+      "path": "OldStandard-Regular.ttf",
+      "bytes": 249668,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Orbitron.ttf",
+      "bytes": 38576,
+      "ext": ".ttf"
+    },
+    {
+      "path": "PixelifySans.ttf",
+      "bytes": 79160,
+      "ext": ".ttf"
+    },
+    {
+      "path": "PressStart2P-Regular.ttf",
+      "bytes": 118204,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Rajdhani-Bold.ttf",
+      "bytes": 400680,
+      "ext": ".ttf"
+    },
+    {
+      "path": "SedgwickAveDisplay-Regular.ttf",
+      "bytes": 140148,
+      "ext": ".ttf"
+    },
+    {
+      "path": "ShareTechMono-Regular.ttf",
+      "bytes": 43272,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Silkscreen-Bold.ttf",
+      "bytes": 30632,
+      "ext": ".ttf"
+    },
+    {
+      "path": "Silkscreen-Regular.ttf",
+      "bytes": 32220,
+      "ext": ".ttf"
+    },
+    {
+      "path": "SpaceMono-Bold.ttf",
+      "bytes": 98232,
+      "ext": ".ttf"
+    },
+    {
+      "path": "SpaceMono-Regular.ttf",
+      "bytes": 99356,
+      "ext": ".ttf"
+    },
+    {
+      "path": "SpecialElite-Regular.ttf",
+      "bytes": 166180,
+      "ext": ".ttf"
+    },
+    {
+      "path": "VT323-Regular.ttf",
+      "bytes": 153116,
+      "ext": ".ttf"
+    }
+  ]
+}

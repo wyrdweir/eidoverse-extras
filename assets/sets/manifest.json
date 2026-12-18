@@ -1,0 +1,377 @@
+{
+  "schema": 2,
+  "domain": "sets",
+  "root": "assets/sets",
+  "description": "Multi-part scene assemblies and layout JSONs (corner, funeral, ocean)",
+  "count": 60,
+  "bytes": 80094950,
+  "categories": [
+    "corner",
+    "funeral",
+    "ocean",
+    "same_seed",
+    "same_seed_src"
+  ],
+  "files": [
+    {
+      "path": "corner/README.md",
+      "bytes": 3837,
+      "ext": ".md",
+      "category": "corner"
+    },
+    {
+      "path": "corner/SOURCES.md",
+      "bytes": 3690,
+      "ext": ".md",
+      "category": "corner"
+    },
+    {
+      "path": "corner/art/sign_art_color_pot.jpg",
+      "bytes": 596122,
+      "ext": ".jpg",
+      "category": "corner"
+    },
+    {
+      "path": "corner/art/sign_art_normal_pot.jpg",
+      "bytes": 701772,
+      "ext": ".jpg",
+      "category": "corner"
+    },
+    {
+      "path": "corner/art/sign_art_orm_pot.jpg",
+      "bytes": 395646,
+      "ext": ".jpg",
+      "category": "corner"
+    },
+    {
+      "path": "funeral/README.md",
+      "bytes": 4732,
+      "ext": ".md",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/SOURCES.md",
+      "bytes": 6301,
+      "ext": ".md",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/bridge_layout.json",
+      "bytes": 608,
+      "ext": ".json",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/crowd_rig.json",
+      "bytes": 336,
+      "ext": ".json",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_bridge.glb",
+      "bytes": 7528476,
+      "ext": ".glb",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_bridge_preview.jpg",
+      "bytes": 23771,
+      "ext": ".jpg",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_crowd.glb",
+      "bytes": 296432,
+      "ext": ".glb",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_crowd_preview.jpg",
+      "bytes": 17264,
+      "ext": ".jpg",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_layout.json",
+      "bytes": 2278,
+      "ext": ".json",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_props.glb",
+      "bytes": 3207640,
+      "ext": ".glb",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_props_preview.jpg",
+      "bytes": 20164,
+      "ext": ".jpg",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_warehouse.glb",
+      "bytes": 6199860,
+      "ext": ".glb",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/funeral_warehouse_preview.jpg",
+      "bytes": 21258,
+      "ext": ".jpg",
+      "category": "funeral"
+    },
+    {
+      "path": "funeral/props_layout.json",
+      "bytes": 386,
+      "ext": ".json",
+      "category": "funeral"
+    },
+    {
+      "path": "ocean/README.md",
+      "bytes": 3678,
+      "ext": ".md",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/SOURCES.md",
+      "bytes": 9137,
+      "ext": ".md",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_house.glb",
+      "bytes": 21802304,
+      "ext": ".glb",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_house_preview.jpg",
+      "bytes": 23618,
+      "ext": ".jpg",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_human.glb",
+      "bytes": 1718356,
+      "ext": ".glb",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_human_preview.jpg",
+      "bytes": 19380,
+      "ext": ".jpg",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_pages.glb",
+      "bytes": 7494772,
+      "ext": ".glb",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_pages_preview.jpg",
+      "bytes": 16710,
+      "ext": ".jpg",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_robot.glb",
+      "bytes": 13519460,
+      "ext": ".glb",
+      "category": "ocean"
+    },
+    {
+      "path": "ocean/ocean_robot_preview.jpg",
+      "bytes": 19218,
+      "ext": ".jpg",
+      "category": "ocean"
+    },
+    {
+      "path": "same_seed/README.md",
+      "bytes": 3091,
+      "ext": ".md",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/SOURCES.md",
+      "bytes": 3841,
+      "ext": ".md",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/materials.json",
+      "bytes": 205698,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/prints/lyrics_page.png",
+      "bytes": 244383,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/prints/poster.png",
+      "bytes": 122796,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/prints/screen_recording.png",
+      "bytes": 111158,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/reflection.hdr",
+      "bytes": 2097202,
+      "ext": ".hdr",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/desk/room.json",
+      "bytes": 1033677,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/materials.json",
+      "bytes": 525426,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/dial.png",
+      "bytes": 38287,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/drawing.png",
+      "bytes": 173166,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/garden_view.png",
+      "bytes": 648604,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/letter.png",
+      "bytes": 212865,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/list.png",
+      "bytes": 66705,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/notebook.png",
+      "bytes": 4100528,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/spelling.png",
+      "bytes": 122022,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/prints/worksheet.png",
+      "bytes": 124125,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/reflection.hdr",
+      "bytes": 2097202,
+      "ext": ".hdr",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/kitchen/room.json",
+      "bytes": 443087,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/materials.json",
+      "bytes": 366831,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/prints/clipboard_form.png",
+      "bytes": 15561,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/prints/notice.png",
+      "bytes": 5058,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/prints/screen_document.png",
+      "bytes": 13678,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/prints/whiteboard_ghosts.png",
+      "bytes": 425446,
+      "ext": ".png",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/reflection.hdr",
+      "bytes": 2097202,
+      "ext": ".hdr",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/lab/room.json",
+      "bytes": 935123,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/sealed_room/materials.json",
+      "bytes": 117100,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed/sealed_room/room.json",
+      "bytes": 11740,
+      "ext": ".json",
+      "category": "same_seed"
+    },
+    {
+      "path": "same_seed_src/README.md",
+      "bytes": 4443,
+      "ext": ".md",
+      "category": "same_seed_src"
+    },
+    {
+      "path": "same_seed_src/export_room.py",
+      "bytes": 65953,
+      "ext": ".py",
+      "category": "same_seed_src"
+    },
+    {
+      "path": "same_seed_src/glb.py",
+      "bytes": 5746,
+      "ext": ".py",
+      "category": "same_seed_src"
+    }
+  ]
+}
