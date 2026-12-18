@@ -1,0 +1,138 @@
+{
+  "schema": 2,
+  "domain": "defs",
+  "root": "assets/defs",
+  "description": "Declarative content manifests and authoring presets (animations, avatars, flora, ground, library credits/starters, sky, structure)",
+  "count": 20,
+  "bytes": 27986,
+  "categories": [
+    "animations",
+    "avatars",
+    "flora",
+    "ground",
+    "library",
+    "sky",
+    "structure"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5382,
+      "ext": ".md"
+    },
+    {
+      "path": "animations/_actionbar.json",
+      "bytes": 948,
+      "ext": ".json",
+      "category": "animations"
+    },
+    {
+      "path": "avatars/claude_robot.json",
+      "bytes": 1656,
+      "ext": ".json",
+      "category": "avatars"
+    },
+    {
+      "path": "avatars/claude_robot_2k.json",
+      "bytes": 1230,
+      "ext": ".json",
+      "category": "avatars"
+    },
+    {
+      "path": "flora/_colors.json",
+      "bytes": 1056,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/_presets.json",
+      "bytes": 1558,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/blackbrush.json",
+      "bytes": 719,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/corn.json",
+      "bytes": 848,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/creosote.json",
+      "bytes": 633,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/galleta_dry.json",
+      "bytes": 583,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/grass.json",
+      "bytes": 814,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/sagebrush.json",
+      "bytes": 697,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/sunflower.json",
+      "bytes": 671,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "flora/yucca.json",
+      "bytes": 464,
+      "ext": ".json",
+      "category": "flora"
+    },
+    {
+      "path": "ground/_palette.json",
+      "bytes": 2107,
+      "ext": ".json",
+      "category": "ground"
+    },
+    {
+      "path": "library/credits.json",
+      "bytes": 5140,
+      "ext": ".json",
+      "category": "library"
+    },
+    {
+      "path": "library/starters.json",
+      "bytes": 1108,
+      "ext": ".json",
+      "category": "library"
+    },
+    {
+      "path": "sky/_clocks.json",
+      "bytes": 543,
+      "ext": ".json",
+      "category": "sky"
+    },
+    {
+      "path": "sky/_presets.json",
+      "bytes": 734,
+      "ext": ".json",
+      "category": "sky"
+    },
+    {
+      "path": "structure/_palette.json",
+      "bytes": 1095,
+      "ext": ".json",
+      "category": "structure"
+    }
+  ]
+}

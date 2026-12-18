@@ -21,6 +21,12 @@
       "bytes": 167680510,
       "description": "VRM avatars and preview thumbnails"
     },
+    "defs": {
+      "manifest": "assets/defs/manifest.json",
+      "count": 20,
+      "bytes": 27986,
+      "description": "Declarative content manifests and authoring presets (animations, avatars, flora, ground, library credits/starters, sky, structure)"
+    },
     "fonts": {
       "manifest": "assets/fonts/manifest.json",
       "count": 34,
