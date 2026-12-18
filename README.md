@@ -1,6 +1,6 @@
 # eidoverse-extras
 
-Open-source 3D asset library and runtime world extensions, optimized for [`eidoverse-worlds`](https://github.com/anima-research/eidoverse-worlds). A fork of SkyShark's [`eidoverse-video`](https://github.com/SkyeShark/eidoverse-video) repository.
+Open-source 3D asset library and runtime world extensions, optimized for [`eidoverse-worlds`](https://github.com/anima-research/eidoverse-worlds). A fork of SkyeShark's [`eidoverse-video`](https://github.com/SkyeShark/eidoverse-video) repository.
 
 ## Repository Layout
 
