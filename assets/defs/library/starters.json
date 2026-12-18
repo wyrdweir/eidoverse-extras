@@ -1,0 +1,13 @@
+{
+  "doc": "Curated starter props shown first in the Build palette (extracted from eidoverse-worlds client/lib/edit/catalog.js so the engine doesn't hardcode library filenames).",
+  "starters": [
+    { "name": "crate (red)",    "path": "assets/models/furniture-props/crate_large_red.glb" },
+    { "name": "crate (blue)",   "path": "assets/models/furniture-props/crate_large_blue.glb" },
+    { "name": "palm tree",      "path": "assets/models/nature/palm_date_tree_tropical_deseert_oasis_plant.glb" },
+    { "name": "joshua tree",    "path": "assets/models/nature/stylized_yucca_joshua_tree_desert_cactus_plant.glb" },
+    { "name": "streetlight",    "path": "assets/models/architecture/streetlight_lamp_light_street_blade_runner_cyberpunk.glb" },
+    { "name": "deco desk",      "path": "assets/models/furniture-props/scifi_art_deco_office_desk.glb" },
+    { "name": "retro computer", "path": "assets/models/furniture-props/scif_cyberpunk_crt_retro_computer_monitor_screen_keyboard_tower.glb" },
+    { "name": "barrels",        "path": "assets/models/furniture-props/scifi_barrels_group_of_four.glb" }
+  ]
+}

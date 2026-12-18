@@ -10,6 +10,7 @@ eidoverse-extras/
 │   ├── animations/           #   VRMA humanoid locomotion, sitting, gestures, emotes (+ ska-band)
 │   ├── audio/                #   Sound effects & ambience (ambient/, books/, weather/)
 │   ├── avatars/              #   VRM avatars + preview thumbnails
+│   ├── defs/                 #   Declarative content defs & presets (animations, avatars, flora, ground, library, sky, structure)
 │   ├── fonts/                #   TTF fonts + OFL license texts
 │   ├── models/               #   Standalone 3D GLB props, vehicles, rooms, creatures, and kits
 │   │   ├── architecture/     #     room interiors, perimeter walls, street props

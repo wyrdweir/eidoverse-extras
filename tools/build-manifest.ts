@@ -16,6 +16,7 @@ const ASSET_DOMAINS = [
   { id: "animations", dir: "assets/animations", description: "VRMA humanoid locomotion, sitting, gesture, and emote clips" },
   { id: "audio",      dir: "assets/audio",      description: "Sound effects and ambience (ambient/, books/, weather/)" },
   { id: "avatars",    dir: "assets/avatars",    description: "VRM avatars and preview thumbnails" },
+  { id: "defs",       dir: "assets/defs",       description: "Declarative content manifests and authoring presets (animations, avatars, flora, ground, library credits/starters, sky, structure)" },
   { id: "fonts",      dir: "assets/fonts",      description: "TrueType fonts and OFL license texts" },
   { id: "models",     dir: "assets/models",     description: "Standalone 3D GLB props, vehicles, rooms, creatures, and kits grouped by theme" },
   { id: "sets",       dir: "assets/sets",       description: "Multi-part scene assemblies and layout JSONs (corner, funeral, ocean)" },
