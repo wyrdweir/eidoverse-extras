@@ -1,0 +1,891 @@
+{
+  "schema": 2,
+  "domain": "textures",
+  "root": "assets/textures",
+  "description": "Shared 2D textures and environment maps (foliage/, particles/, sky/)",
+  "count": 146,
+  "bytes": 62515394,
+  "categories": [
+    "foliage",
+    "particles",
+    "sky"
+  ],
+  "files": [
+    {
+      "path": "foliage/blackbrush_albedo.png",
+      "bytes": 867838,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_normal.png",
+      "bytes": 256144,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_roughness.png",
+      "bytes": 151641,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_stem_albedo.png",
+      "bytes": 2334028,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_stem_normal.png",
+      "bytes": 3051200,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_stem_roughness.png",
+      "bytes": 668935,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blackbrush_translucency.png",
+      "bytes": 57081,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blades_meadow_albedo.png",
+      "bytes": 619577,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blades_meadow_fit.json",
+      "bytes": 749,
+      "ext": ".json",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blades_meadow_normal.png",
+      "bytes": 371666,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blades_meadow_roughness.png",
+      "bytes": 371328,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/blades_meadow_translucency.png",
+      "bytes": 381721,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/corn_albedo.png",
+      "bytes": 1891466,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/corn_normal.png",
+      "bytes": 1512283,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/corn_roughness.png",
+      "bytes": 684374,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/corn_translucency.png",
+      "bytes": 1021093,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_albedo.png",
+      "bytes": 955753,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_normal.png",
+      "bytes": 281094,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_roughness.png",
+      "bytes": 202564,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_stem_albedo.png",
+      "bytes": 2597034,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_stem_normal.png",
+      "bytes": 3076365,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_stem_roughness.png",
+      "bytes": 686613,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/creosote_translucency.png",
+      "bytes": 123471,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_albedo.png",
+      "bytes": 766892,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_fit.json",
+      "bytes": 2847,
+      "ext": ".json",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_normal.png",
+      "bytes": 859269,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_roughness.png",
+      "bytes": 273182,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_src/README.md",
+      "bytes": 2686,
+      "ext": ".md",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_src/assemble_sheet.py",
+      "bytes": 14284,
+      "ext": ".py",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_src/daisy_art.py",
+      "bytes": 35783,
+      "ext": ".py",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_src/fetch_refs.py",
+      "bytes": 4131,
+      "ext": ".py",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_src/preview.py",
+      "bytes": 1439,
+      "ext": ".py",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/daisy_translucency.png",
+      "bytes": 164248,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sagebrush_albedo.png",
+      "bytes": 1245381,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sagebrush_normal.png",
+      "bytes": 558270,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sagebrush_roughness.png",
+      "bytes": 255839,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sagebrush_translucency.png",
+      "bytes": 213263,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/shrub_anchors.json",
+      "bytes": 225,
+      "ext": ".json",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sunflower_albedo.png",
+      "bytes": 1647168,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sunflower_fit.json",
+      "bytes": 1001,
+      "ext": ".json",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sunflower_normal.png",
+      "bytes": 1296721,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sunflower_roughness.png",
+      "bytes": 700484,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/sunflower_translucency.png",
+      "bytes": 497833,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/yucca_kit_albedo.png",
+      "bytes": 1122969,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/yucca_kit_normal.png",
+      "bytes": 957116,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/yucca_kit_roughness.png",
+      "bytes": 354934,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "foliage/yucca_kit_translucency.png",
+      "bytes": 130569,
+      "ext": ".png",
+      "category": "foliage"
+    },
+    {
+      "path": "particles/circle_01.png",
+      "bytes": 69755,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/circle_02.png",
+      "bytes": 43380,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/circle_03.png",
+      "bytes": 72952,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/circle_04.png",
+      "bytes": 59557,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/dirt_01.png",
+      "bytes": 47313,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/dirt_02.png",
+      "bytes": 54060,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/dirt_03.png",
+      "bytes": 114937,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/dot.png",
+      "bytes": 1756,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/fire_01.png",
+      "bytes": 99891,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/fire_02.png",
+      "bytes": 88453,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_01.png",
+      "bytes": 54099,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_02.png",
+      "bytes": 68498,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_03.png",
+      "bytes": 49857,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_04.png",
+      "bytes": 70731,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_05.png",
+      "bytes": 13395,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flame_06.png",
+      "bytes": 15971,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/flare_01.png",
+      "bytes": 42886,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/glow_hard.png",
+      "bytes": 4982,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/glow_soft.png",
+      "bytes": 4489,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/light_01.png",
+      "bytes": 93470,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/light_02.png",
+      "bytes": 93415,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/light_03.png",
+      "bytes": 100114,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/magic_01.png",
+      "bytes": 81687,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/magic_02.png",
+      "bytes": 86500,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/magic_03.png",
+      "bytes": 58093,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/magic_04.png",
+      "bytes": 50082,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/magic_05.png",
+      "bytes": 74794,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/muzzle_01.png",
+      "bytes": 81811,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/muzzle_02.png",
+      "bytes": 58365,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/muzzle_03.png",
+      "bytes": 57240,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/muzzle_04.png",
+      "bytes": 62593,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/muzzle_05.png",
+      "bytes": 54088,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/ring.png",
+      "bytes": 5996,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/scorch_01.png",
+      "bytes": 60598,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/scorch_02.png",
+      "bytes": 74485,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/scorch_03.png",
+      "bytes": 91921,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/scratch_01.png",
+      "bytes": 65462,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/slash_01.png",
+      "bytes": 25465,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/slash_03.png",
+      "bytes": 16634,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/slash_04.png",
+      "bytes": 17889,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_01.png",
+      "bytes": 97452,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_02.png",
+      "bytes": 96825,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_03.png",
+      "bytes": 39737,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_04.png",
+      "bytes": 97568,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_05.png",
+      "bytes": 83445,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_06.png",
+      "bytes": 62156,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_07.png",
+      "bytes": 77838,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_08.png",
+      "bytes": 90424,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_09.png",
+      "bytes": 87963,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/smoke_10.png",
+      "bytes": 90497,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_01.png",
+      "bytes": 95070,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_02.png",
+      "bytes": 101613,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_03.png",
+      "bytes": 79574,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_04.png",
+      "bytes": 83811,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_05.png",
+      "bytes": 64808,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_06.png",
+      "bytes": 46347,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/spark_07.png",
+      "bytes": 40968,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_01.png",
+      "bytes": 42118,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_02.png",
+      "bytes": 49897,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_03.png",
+      "bytes": 56622,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_04.png",
+      "bytes": 30613,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_05.png",
+      "bytes": 62216,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_06.png",
+      "bytes": 35453,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_07.png",
+      "bytes": 32369,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_08.png",
+      "bytes": 26479,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_09.png",
+      "bytes": 50142,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/star_8_points.png",
+      "bytes": 14674,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/symbol_01.png",
+      "bytes": 9088,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_01.png",
+      "bytes": 38406,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_02.png",
+      "bytes": 39395,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_03.png",
+      "bytes": 42254,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_04.png",
+      "bytes": 47104,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_05.png",
+      "bytes": 42174,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_06.png",
+      "bytes": 36247,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/trace_07.png",
+      "bytes": 33145,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/twirl_01.png",
+      "bytes": 51060,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/twirl_02.png",
+      "bytes": 76886,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/twirl_03.png",
+      "bytes": 81463,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/window_01.png",
+      "bytes": 33759,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/window_02.png",
+      "bytes": 39286,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/window_03.png",
+      "bytes": 16860,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "particles/window_04.png",
+      "bytes": 52143,
+      "ext": ".png",
+      "category": "particles"
+    },
+    {
+      "path": "sky/celestial/RINGWORLDskyelement.glb",
+      "bytes": 4049408,
+      "ext": ".glb",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/SolarPanel001_1K-JPG_Color.jpg",
+      "bytes": 1447947,
+      "ext": ".jpg",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/SolarPanel001_1K-JPG_Metalness.jpg",
+      "bytes": 660204,
+      "ext": ".jpg",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/SolarPanel001_1K-JPG_NormalGL.jpg",
+      "bytes": 620257,
+      "ext": ".jpg",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/SolarPanel001_1K-JPG_Roughness.jpg",
+      "bytes": 560320,
+      "ext": ".jpg",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/asteroid_cluster_v3.glb",
+      "bytes": 3394664,
+      "ext": ".glb",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/asteroid_moon_baked.png",
+      "bytes": 1438044,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/asteroid_moon_normal.png",
+      "bytes": 3303678,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/ring_band_ao.png",
+      "bytes": 438023,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/ring_band_height.png",
+      "bytes": 402595,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/ring_band_normal.png",
+      "bytes": 1102317,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/ringworldlandmask.png",
+      "bytes": 48455,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/celestial/rock_giant.png",
+      "bytes": 3507174,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/kloppenheim_puresky_ldr.png",
+      "bytes": 434997,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/moon_color_1k.jpg",
+      "bytes": 139068,
+      "ext": ".jpg",
+      "category": "sky"
+    },
+    {
+      "path": "sky/rain_streak.png",
+      "bytes": 24932,
+      "ext": ".png",
+      "category": "sky"
+    },
+    {
+      "path": "sky/starmap_tycho_4k.jpg",
+      "bytes": 3009146,
+      "ext": ".jpg",
+      "category": "sky"
+    }
+  ]
+}

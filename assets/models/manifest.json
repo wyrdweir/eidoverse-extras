@@ -1,0 +1,3566 @@
+{
+  "schema": 2,
+  "domain": "models",
+  "root": "assets/models",
+  "description": "Standalone 3D GLB props, vehicles, rooms, creatures, and kits grouped by theme",
+  "count": 591,
+  "bytes": 1674578758,
+  "categories": [
+    "architecture",
+    "books",
+    "creatures",
+    "furniture-props",
+    "music",
+    "nature",
+    "robotics",
+    "ruins",
+    "vehicles"
+  ],
+  "files": [
+    {
+      "path": "_forward_axes.json",
+      "bytes": 853,
+      "ext": ".json"
+    },
+    {
+      "path": "architecture/parking_meter_electronic_street_blade_runner_cyberpunk.glb",
+      "bytes": 5539736,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/parking_meter_electronic_street_blade_runner_cyberpunk_preview.jpg",
+      "bytes": 21703,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_computer.glb",
+      "bytes": 1844652,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_desk.glb",
+      "bytes": 1172528,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_door.glb",
+      "bytes": 718628,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_guitar.glb",
+      "bytes": 1313068,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_radiator.glb",
+      "bytes": 1252128,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_rest.glb",
+      "bytes": 5422452,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_desk_window.glb",
+      "bytes": 1102112,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_kitchen_fridge.glb",
+      "bytes": 1830312,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_kitchen_fronts.glb",
+      "bytes": 4902624,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_kitchen_rest.glb",
+      "bytes": 4494344,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_kitchen_table.glb",
+      "bytes": 5218496,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_lab_bench.glb",
+      "bytes": 3427208,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_lab_chair.glb",
+      "bytes": 1943128,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_lab_radiators.glb",
+      "bytes": 1844492,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_lab_rest.glb",
+      "bytes": 21713444,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_sealed_room_bench.glb",
+      "bytes": 4748816,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_sealed_room_door.glb",
+      "bytes": 876308,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_sealed_room_fixtures.glb",
+      "bytes": 1770940,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_sealed_room_plates.glb",
+      "bytes": 1174304,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/same_seed_sealed_room_rest.glb",
+      "bytes": 48240,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_gate.glb",
+      "bytes": 11661860,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_gate_preview.jpg",
+      "bytes": 18604,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_middle_use_between_two_pillars.glb",
+      "bytes": 11627392,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_middle_use_between_two_pillars_preview.jpg",
+      "bytes": 22166,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_pillar.glb",
+      "bytes": 11608592,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_wall_pillar_preview.jpg",
+      "bytes": 17818,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_watchtower_standalone_or_with_wall_middle_four_way.glb",
+      "bytes": 11654068,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/scifi_perimeter_watchtower_standalone_or_with_wall_middle_four_way_preview.jpg",
+      "bytes": 20619,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/streetlight_lamp_light_street_blade_runner_cyberpunk.glb",
+      "bytes": 6726644,
+      "ext": ".glb",
+      "category": "architecture"
+    },
+    {
+      "path": "architecture/streetlight_lamp_light_street_blade_runner_cyberpunk_preview.jpg",
+      "bytes": 20414,
+      "ext": ".jpg",
+      "category": "architecture"
+    },
+    {
+      "path": "books/janus/lining.jpg",
+      "bytes": 376516,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/janus/page_edges.jpg",
+      "bytes": 35500,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/janus/simulacraAndSimulators.pdf",
+      "bytes": 4859704,
+      "ext": ".pdf",
+      "category": "books"
+    },
+    {
+      "path": "books/janus/wrap_basecolor.jpg",
+      "bytes": 1134764,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/janus/wrap_normal.png",
+      "bytes": 7028541,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/janus/wrap_orm.png",
+      "bytes": 2507446,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/simulacra_and_simulators_book_janus_repligate_crimson_bookcloth_hardcover_readable_pages.glb",
+      "bytes": 11753188,
+      "ext": ".glb",
+      "category": "books"
+    },
+    {
+      "path": "books/simulacra_and_simulators_book_janus_repligate_crimson_bookcloth_hardcover_readable_pages_preview.jpg",
+      "bytes": 20293,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_00_title.jpg",
+      "bytes": 69451,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_01_contents.jpg",
+      "bytes": 150445,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_02_preface.jpg",
+      "bytes": 631013,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_03_multiverse.jpg",
+      "bytes": 495611,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_04_zeroshot.jpg",
+      "bytes": 532385,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_05_listsort.jpg",
+      "bytes": 340555,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_06_promptprog.jpg",
+      "bytes": 547950,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_07_cev.jpg",
+      "bytes": 467604,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_08_curation.jpg",
+      "bytes": 580282,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_09_hpmor.jpg",
+      "bytes": 502853,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_10_prophecies.jpg",
+      "bytes": 335609,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_11_simulators.jpg",
+      "bytes": 464094,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_12_exmachina.jpg",
+      "bytes": 506615,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_13_anomalous.jpg",
+      "bytes": 530240,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_14_roleplay.jpg",
+      "bytes": 566762,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/spreads/spread_15_end.jpg",
+      "bytes": 66560,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
+      "path": "books/template/README.md",
+      "bytes": 5605,
+      "ext": ".md",
+      "category": "books"
+    },
+    {
+      "path": "books/template/back.png",
+      "bytes": 22044,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/template/front.png",
+      "bytes": 24916,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/template/lining.png",
+      "bytes": 28982,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/template/spine.png",
+      "bytes": 13622,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "books/template/spread_00.png",
+      "bytes": 13628,
+      "ext": ".png",
+      "category": "books"
+    },
+    {
+      "path": "creatures/cactus_wren_bird_animated_desert_songbird_calling_hopping_walking.glb",
+      "bytes": 12167256,
+      "ext": ".glb",
+      "category": "creatures"
+    },
+    {
+      "path": "creatures/cactus_wren_bird_animated_desert_songbird_calling_hopping_walking_preview.jpg",
+      "bytes": 24048,
+      "ext": ".jpg",
+      "category": "creatures"
+    },
+    {
+      "path": "creatures/crow_bird_animated_corvid_raven_black_cawing_flying_walking.glb",
+      "bytes": 2949752,
+      "ext": ".glb",
+      "category": "creatures"
+    },
+    {
+      "path": "creatures/crow_bird_animated_corvid_raven_black_cawing_flying_walking_preview.jpg",
+      "bytes": 21219,
+      "ext": ".jpg",
+      "category": "creatures"
+    },
+    {
+      "path": "creatures/tiger_shark_swimming_animated_ocean_sea_predator_fish.glb",
+      "bytes": 12834468,
+      "ext": ".glb",
+      "category": "creatures"
+    },
+    {
+      "path": "creatures/tiger_shark_swimming_animated_ocean_sea_predator_fish_preview.jpg",
+      "bytes": 6549,
+      "ext": ".jpg",
+      "category": "creatures"
+    },
+    {
+      "path": "furniture-props/carbine/README.md",
+      "bytes": 2479,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/SOURCES.md",
+      "bytes": 1514,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine.glb",
+      "bytes": 1204052,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_id.png",
+      "bytes": 89760,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_layered.json",
+      "bytes": 7177,
+      "ext": ".json",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_marks.png",
+      "bytes": 33014,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_masks_a.png",
+      "bytes": 11109550,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_masks_b.png",
+      "bytes": 4341249,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_normal.png",
+      "bytes": 2421298,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/carbine/carbine_relief.png",
+      "bytes": 250898,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/computer_servers_rack_with_fans_on_back_row_of_four_4_columns.glb",
+      "bytes": 93821508,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/computer_servers_rack_with_fans_on_back_row_of_four_4_columns_preview.jpg",
+      "bytes": 20185,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/computer_servers_rack_with_fans_on_back_single_column.glb",
+      "bytes": 56491092,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/computer_servers_rack_with_fans_on_back_single_column_preview.jpg",
+      "bytes": 18243,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_books.glb",
+      "bytes": 4793480,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_books_preview.jpg",
+      "bytes": 21474,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_bench.glb",
+      "bytes": 7109620,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_bench_preview.jpg",
+      "bytes": 20126,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_bulb.glb",
+      "bytes": 617364,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_bulb_preview.jpg",
+      "bytes": 16776,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_fire.glb",
+      "bytes": 16244816,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_fire_preview.jpg",
+      "bytes": 20365,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_marchers.glb",
+      "bytes": 5752168,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_marchers_preview.jpg",
+      "bytes": 17676,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_pole.glb",
+      "bytes": 3459616,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_pole_preview.jpg",
+      "bytes": 16953,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_sign.glb",
+      "bytes": 1376904,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_sign_preview.jpg",
+      "bytes": 16697,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_green.glb",
+      "bytes": 3043236,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_green_preview.jpg",
+      "bytes": 21270,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_mustard.glb",
+      "bytes": 3143160,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_mustard_preview.jpg",
+      "bytes": 22106,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_orange.glb",
+      "bytes": 3108044,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_camp_tent_dome_orange_preview.jpg",
+      "bytes": 22000,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_chair.glb",
+      "bytes": 3736420,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_chair_preview.jpg",
+      "bytes": 19910,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_clock.glb",
+      "bytes": 2290504,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_clock_preview.jpg",
+      "bytes": 19703,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_curtain.glb",
+      "bytes": 4457024,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_curtain_preview.jpg",
+      "bytes": 18569,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_desk.glb",
+      "bytes": 2499816,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_desk_preview.jpg",
+      "bytes": 21951,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_lamp.glb",
+      "bytes": 6064732,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_lamp_preview.jpg",
+      "bytes": 19546,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_laptop.glb",
+      "bytes": 2601524,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_laptop_preview.jpg",
+      "bytes": 20303,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_mug.glb",
+      "bytes": 522156,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_mug_preview.jpg",
+      "bytes": 19477,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_notebook.glb",
+      "bytes": 3615876,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_notebook_preview.jpg",
+      "bytes": 18708,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_pages.glb",
+      "bytes": 2713816,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_pages_preview.jpg",
+      "bytes": 20008,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_pen.glb",
+      "bytes": 752036,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_pen_preview.jpg",
+      "bytes": 16832,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_rug.glb",
+      "bytes": 8309920,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_rug_preview.jpg",
+      "bytes": 24160,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_window.glb",
+      "bytes": 2438932,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/corner_window_preview.jpg",
+      "bytes": 21624,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_blue.glb",
+      "bytes": 7399928,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_blue_preview.jpg",
+      "bytes": 20829,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_green.glb",
+      "bytes": 7440940,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_green_preview.jpg",
+      "bytes": 24752,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_red.glb",
+      "bytes": 7444404,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_red_preview.jpg",
+      "bytes": 21305,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_yellow.glb",
+      "bytes": 7404344,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/crate_large_yellow_preview.jpg",
+      "bytes": 24869,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cult_shoes_nike_sneakers_heavens_gate_creepy_footwear_cultism_dark_sad.glb",
+      "bytes": 12499572,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cult_shoes_nike_sneakers_heavens_gate_creepy_footwear_cultism_dark_sad_preview.jpg",
+      "bytes": 22175,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cyborg_brain_cybernetic_implant_neuralink_cyberbrain_organ.glb",
+      "bytes": 49890344,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cyborg_brain_cybernetic_implant_neuralink_cyberbrain_organ_preview.jpg",
+      "bytes": 25200,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cyborg_heart_cybernetic_implant_cyberheart_organ.glb",
+      "bytes": 46520376,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/cyborg_heart_cybernetic_implant_cyberheart_organ_preview.jpg",
+      "bytes": 22955,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/inanna_tech_cyber_scifi_sphere_orb.glb",
+      "bytes": 4596764,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/inanna_tech_cyber_scifi_sphere_orb_preview.jpg",
+      "bytes": 20548,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scif_cyberpunk_crt_retro_computer_monitor_screen_keyboard_tower.glb",
+      "bytes": 40291124,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scif_cyberpunk_crt_retro_computer_monitor_screen_keyboard_tower_preview.jpg",
+      "bytes": 23737,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_art_deco_office_desk.glb",
+      "bytes": 15113400,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_art_deco_office_desk_preview.jpg",
+      "bytes": 19673,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_group_of_four.glb",
+      "bytes": 10076704,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_group_of_four_preview.jpg",
+      "bytes": 24686,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_single.glb",
+      "bytes": 9674536,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_single_preview.jpg",
+      "bytes": 24338,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_strapped_to_scifi_pallet.glb",
+      "bytes": 10183816,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_strapped_to_scifi_pallet_preview.jpg",
+      "bytes": 25118,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_strapped_to_scifi_pallet_with_plastic_wrap_on_top.glb",
+      "bytes": 11387636,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_barrels_strapped_to_scifi_pallet_with_plastic_wrap_on_top_preview.jpg",
+      "bytes": 26094,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_cyberpunk_intermodal_shipping_container_crate_blue.glb",
+      "bytes": 5372516,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_cyberpunk_intermodal_shipping_container_crate_blue_preview.jpg",
+      "bytes": 21429,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_blue.glb",
+      "bytes": 10346520,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_blue_preview.jpg",
+      "bytes": 23492,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_green.glb",
+      "bytes": 10356216,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_green_preview.jpg",
+      "bytes": 23780,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_orange.glb",
+      "bytes": 10358956,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_orange_preview.jpg",
+      "bytes": 24155,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_purple.glb",
+      "bytes": 10358120,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_purple_preview.jpg",
+      "bytes": 25621,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_red.glb",
+      "bytes": 10356076,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_quad_small_drone_red_preview.jpg",
+      "bytes": 26023,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_single_pallet.glb",
+      "bytes": 9599780,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_single_pallet_preview.jpg",
+      "bytes": 17384,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_stack_of_pallets.glb",
+      "bytes": 10054808,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_stack_of_pallets_preview.jpg",
+      "bytes": 19431,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_stack_of_pallets_with_one_leaning_on_side.glb",
+      "bytes": 10123764,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/scifi_stack_of_pallets_with_one_leaning_on_side_preview.jpg",
+      "bytes": 21362,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/single_loose_computer_server.glb",
+      "bytes": 4339352,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/single_loose_computer_server_preview.jpg",
+      "bytes": 19500,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/tandem-1896/README.md",
+      "bytes": 2920,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/tandem-1896/SOURCES.md",
+      "bytes": 2445,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/tandem-1896/tandem.glb",
+      "bytes": 19289228,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/README.md",
+      "bytes": 4737,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/SOURCES.md",
+      "bytes": 16228,
+      "ext": ".md",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/c64.glb",
+      "bytes": 10847800,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/dectalk.glb",
+      "bytes": 3331340,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/desktop2001.glb",
+      "bytes": 11928736,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/mac1984.glb",
+      "bytes": 8313232,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/mainframe.glb",
+      "bytes": 6621476,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/mainframe_layout.json",
+      "bytes": 16154,
+      "ext": ".json",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/mainframe_mask.png",
+      "bytes": 3671848,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/speakspell.glb",
+      "bytes": 7213288,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/teletype.glb",
+      "bytes": 752216,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/teletype_layout.json",
+      "bytes": 591,
+      "ext": ".json",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/teletype_mask.png",
+      "bytes": 3632874,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Fabric030/Fabric030_Color.jpg",
+      "bytes": 1681447,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Fabric030/Fabric030_NormalGL.jpg",
+      "bytes": 2682952,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Fabric030/Fabric030_Roughness.jpg",
+      "bytes": 866950,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Fingerprints002_1k/Fingerprints002_1k_Color.jpg",
+      "bytes": 286229,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal041A/Metal041A_Color.jpg",
+      "bytes": 627387,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal041A/Metal041A_NormalGL.jpg",
+      "bytes": 696581,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal041A/Metal041A_Roughness.jpg",
+      "bytes": 344091,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal046A/Metal046A_Color.jpg",
+      "bytes": 445631,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal046A/Metal046A_NormalGL.jpg",
+      "bytes": 1272501,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal046A/Metal046A_Roughness.jpg",
+      "bytes": 383275,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal049A/Metal049A_Color.jpg",
+      "bytes": 455982,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal049A/Metal049A_NormalGL.jpg",
+      "bytes": 331693,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Metal049A/Metal049A_Roughness.jpg",
+      "bytes": 295377,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/PaintedMetal002/PaintedMetal002_Color.jpg",
+      "bytes": 1790936,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/PaintedMetal002/PaintedMetal002_NormalGL.jpg",
+      "bytes": 1523393,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/PaintedMetal002/PaintedMetal002_Roughness.jpg",
+      "bytes": 472162,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Paper004/Paper004_Color.jpg",
+      "bytes": 1592347,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Paper004/Paper004_NormalGL.jpg",
+      "bytes": 1813460,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Paper004/Paper004_Roughness.jpg",
+      "bytes": 536961,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic003_1k/Plastic003_1k_Color.jpg",
+      "bytes": 86563,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic003_1k/Plastic003_1k_NormalGL.jpg",
+      "bytes": 282538,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic003_1k/Plastic003_1k_Roughness.jpg",
+      "bytes": 253789,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic004/Plastic004_Color.jpg",
+      "bytes": 253473,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic004/Plastic004_NormalGL.jpg",
+      "bytes": 2511903,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic004/Plastic004_Roughness.jpg",
+      "bytes": 558262,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic006_1k/Plastic006_1k_Color.jpg",
+      "bytes": 149380,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic006_1k/Plastic006_1k_NormalGL.jpg",
+      "bytes": 53752,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic006_1k/Plastic006_1k_Roughness.jpg",
+      "bytes": 206102,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic013B_1k/Plastic013B_1k_Color.jpg",
+      "bytes": 139767,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic013B_1k/Plastic013B_1k_NormalGL.jpg",
+      "bytes": 254772,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic013B_1k/Plastic013B_1k_Roughness.jpg",
+      "bytes": 308616,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic018B_1k/Plastic018B_1k_Color.jpg",
+      "bytes": 293348,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic018B_1k/Plastic018B_1k_NormalGL.jpg",
+      "bytes": 251636,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Plastic018B_1k/Plastic018B_1k_Roughness.jpg",
+      "bytes": 358111,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Rubber004_1k/Rubber004_1k_Color.jpg",
+      "bytes": 308633,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Rubber004_1k/Rubber004_1k_NormalGL.jpg",
+      "bytes": 564723,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Rubber004_1k/Rubber004_1k_Roughness.jpg",
+      "bytes": 439161,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/tex/Smear004_1k/Smear004_1k_Color.jpg",
+      "bytes": 232961,
+      "ext": ".jpg",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/voder.glb",
+      "bytes": 3503104,
+      "ext": ".glb",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/voder_layout.json",
+      "bytes": 893,
+      "ext": ".json",
+      "category": "furniture-props"
+    },
+    {
+      "path": "furniture-props/voice-machines/voder_mask.png",
+      "bytes": 3837118,
+      "ext": ".png",
+      "category": "furniture-props"
+    },
+    {
+      "path": "music/ska_amps.glb",
+      "bytes": 10643708,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_amps_preview.jpg",
+      "bytes": 19032,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_bass.glb",
+      "bytes": 3859428,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_bass_preview.jpg",
+      "bytes": 20523,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_drums.glb",
+      "bytes": 8827660,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_drums_preview.jpg",
+      "bytes": 23177,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_guitar.glb",
+      "bytes": 4166456,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_guitar_preview.jpg",
+      "bytes": 20739,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_organ.glb",
+      "bytes": 4921952,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_organ_preview.jpg",
+      "bytes": 22139,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_props.glb",
+      "bytes": 2015392,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_props_preview.jpg",
+      "bytes": 18123,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_sax.glb",
+      "bytes": 6568012,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_sax_preview.jpg",
+      "bytes": 20839,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_trombone.glb",
+      "bytes": 4134128,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_trombone_preview.jpg",
+      "bytes": 21222,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_trumpet.glb",
+      "bytes": 5335060,
+      "ext": ".glb",
+      "category": "music"
+    },
+    {
+      "path": "music/ska_trumpet_preview.jpg",
+      "bytes": 22641,
+      "ext": ".jpg",
+      "category": "music"
+    },
+    {
+      "path": "nature/corn_cob_low.glb",
+      "bytes": 7956,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/README.md",
+      "bytes": 3412,
+      "ext": ".md",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/SOURCES.md",
+      "bytes": 2907,
+      "ext": ".md",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/desert.json",
+      "bytes": 19585,
+      "ext": ".json",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/desert_A.glb",
+      "bytes": 2707700,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/desert_B.glb",
+      "bytes": 12543884,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/desert_C.glb",
+      "bytes": 873428,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/desert_scrub.glb",
+      "bytes": 199932,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/mid_marks.png",
+      "bytes": 1670586,
+      "ext": ".png",
+      "category": "nature"
+    },
+    {
+      "path": "nature/desert/near_marks.png",
+      "bytes": 1635051,
+      "ext": ".png",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/README.md",
+      "bytes": 2229,
+      "ext": ".md",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/SOURCES.md",
+      "bytes": 1811,
+      "ext": ".md",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/basil.glb",
+      "bytes": 586504,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/corn_plant.glb",
+      "bytes": 1823356,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/monstera.glb",
+      "bytes": 2012420,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/rubber_plant.glb",
+      "bytes": 1309172,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/houseplants/watering_can.glb",
+      "bytes": 61436,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/palm_date_tree_tropical_deseert_oasis_plant.glb",
+      "bytes": 10412516,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/palm_date_tree_tropical_deseert_oasis_plant_preview.jpg",
+      "bytes": 23701,
+      "ext": ".jpg",
+      "category": "nature"
+    },
+    {
+      "path": "nature/stylized_yucca_joshua_tree_desert_cactus_plant.glb",
+      "bytes": 19370112,
+      "ext": ".glb",
+      "category": "nature"
+    },
+    {
+      "path": "nature/stylized_yucca_joshua_tree_desert_cactus_plant_preview.jpg",
+      "bytes": 22987,
+      "ext": ".jpg",
+      "category": "nature"
+    },
+    {
+      "path": "robotics/LICENSE",
+      "bytes": 1323,
+      "ext": "",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/README.md",
+      "bytes": 3829,
+      "ext": ".md",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/THIRD_PARTY.md",
+      "bytes": 1920,
+      "ext": ".md",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/catalog.json",
+      "bytes": 251187,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/air.json",
+      "bytes": 6850,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/arm.json",
+      "bytes": 16181,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/articulated.json",
+      "bytes": 3355,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/build_surfaces.json",
+      "bytes": 4775,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/filament.json",
+      "bytes": 3185,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/foundations.json",
+      "bytes": 9697,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/humanoid.json",
+      "bytes": 50457,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/humanoid_running.json",
+      "bytes": 3223571,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/interaction.json",
+      "bytes": 19737,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/mantis.json",
+      "bytes": 130070,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing.json",
+      "bytes": 23886,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing__ball_tool.json",
+      "bytes": 1706,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing__cnc_relief.json",
+      "bytes": 22212,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing__cnc_rotary.json",
+      "bytes": 29563,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing__rotary_fixture.json",
+      "bytes": 12096,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing_cnc.json",
+      "bytes": 26634,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing_cnc_relief.json",
+      "bytes": 27031,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing_fdm.json",
+      "bytes": 30350,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing_filament_spool.json",
+      "bytes": 4182,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/manufacturing_spool_mount.json",
+      "bytes": 1386,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/mobility.json",
+      "bytes": 36482,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/payloads.json",
+      "bytes": 185950,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/platforms.json",
+      "bytes": 60299,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/process.json",
+      "bytes": 10790,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/quadruped.json",
+      "bytes": 17620,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/quadruped_running.json",
+      "bytes": 2015588,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/stock.json",
+      "bytes": 10856,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/metadata/structure.json",
+      "bytes": 6714,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/air__air.glb",
+      "bytes": 991432,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/air__mechanisms.glb",
+      "bytes": 991432,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__clamp_adapter.glb",
+      "bytes": 46116,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__elbow.glb",
+      "bytes": 170136,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__forearm.glb",
+      "bytes": 77016,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__mc110_adapter.glb",
+      "bytes": 34684,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__mechanisms.glb",
+      "bytes": 513408,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__shoulder.glb",
+      "bytes": 198092,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__sm40_adapter.glb",
+      "bytes": 47108,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__upper.glb",
+      "bytes": 77112,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/arm__wrist.glb",
+      "bytes": 188548,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/articulated__mechanisms.glb",
+      "bytes": 438972,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/foundations__linear.glb",
+      "bytes": 179540,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/foundations__mechanisms.glb",
+      "bytes": 1371232,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/foundations__rotary.glb",
+      "bytes": 307332,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/foundations__scara_arm.glb",
+      "bytes": 544480,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/foundations__tooling.glb",
+      "bytes": 343396,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/humanoid__humanoid_receiver_study.glb",
+      "bytes": 3540340,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__antenna.glb",
+      "bytes": 88996,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__camera.glb",
+      "bytes": 149076,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__diagnostic.glb",
+      "bytes": 79760,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__face.glb",
+      "bytes": 155464,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__hand.glb",
+      "bytes": 627904,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__lidar.glb",
+      "bytes": 103232,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/interaction__mechanisms.glb",
+      "bytes": 1104368,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/mantis__mechanisms.glb",
+      "bytes": 5727300,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__ball_tool.glb",
+      "bytes": 48824,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__cnc.glb",
+      "bytes": 875992,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__cnc_clamp.glb",
+      "bytes": 11804,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__cnc_plate.glb",
+      "bytes": 36412,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__cnc_relief.glb",
+      "bytes": 896444,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__cnc_rotary.glb",
+      "bytes": 1434312,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__fdm.glb",
+      "bytes": 1139884,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__fdm_plate.glb",
+      "bytes": 21992,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__filament_spool.glb",
+      "bytes": 277236,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__gantry.glb",
+      "bytes": 598356,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__mechanisms.glb",
+      "bytes": 1044948,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__push_fitting.glb",
+      "bytes": 46956,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__rotary_fixture.glb",
+      "bytes": 573944,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__spool_mount.glb",
+      "bytes": 26660,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/manufacturing__tube_support.glb",
+      "bytes": 34808,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/mobility__body.glb",
+      "bytes": 237920,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/mobility__mechanisms.glb",
+      "bytes": 892944,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/mobility__tracks.glb",
+      "bytes": 656200,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__arm_clamp.glb",
+      "bytes": 864056,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__arm_hand.glb",
+      "bytes": 1110576,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__drone_clamp.glb",
+      "bytes": 1726952,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__drone_hand.glb",
+      "bytes": 1973776,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__mechanisms.glb",
+      "bytes": 3879856,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/payloads__rover_arm.glb",
+      "bytes": 2145324,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/platforms__mechanisms.glb",
+      "bytes": 2488664,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/platforms__rover.glb",
+      "bytes": 1265384,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/platforms__survey.glb",
+      "bytes": 1297964,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/process__extruder.glb",
+      "bytes": 272980,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/process__mechanisms.glb",
+      "bytes": 736060,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/process__spindle.glb",
+      "bytes": 256608,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/process__vacuum.glb",
+      "bytes": 329240,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/quadruped__quadruped_receiver_study.glb",
+      "bytes": 1598528,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/rotors_air_air__air_air_rotors.glb",
+      "bytes": 992856,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/rotors_payloads_v9_drone_clamp__payloads_v9_drone_clamp_rotors.glb",
+      "bytes": 1728396,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/rotors_payloads_v9_drone_hand__payloads_v9_drone_hand_rotors.glb",
+      "bytes": 1975220,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/rotors_platforms_v11_survey__platforms_v11_survey_rotors.glb",
+      "bytes": 1299408,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__actuator.sm40.pan.pilot.glb",
+      "bytes": 7392,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__actuator.sm40.pan.rotor.glb",
+      "bytes": 27692,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__actuator.sm40.tilt.axle.glb",
+      "bytes": 10336,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__actuator.sm40.tilt.cradle.glb",
+      "bytes": 27152,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__adapter.mc110.tc70.glb",
+      "bytes": 34164,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__bearing.tc70.pitch.collar.glb",
+      "bytes": 19772,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__bearing.tc70.pitch.housing.glb",
+      "bytes": 34988,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__bearing.tc70.pitch.insert.glb",
+      "bytes": 20052,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__bearing.tc70.pitch.spindle.glb",
+      "bytes": 19800,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__carrier.tc70.process.glb",
+      "bytes": 24264,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__carrier.tc70.quill.glb",
+      "bytes": 30828,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__carrier.tc70.wrist.glb",
+      "bytes": 25308,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__common.glb",
+      "bytes": 355976,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__connector.power.14mm.glb",
+      "bytes": 20556,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__flange.mc110.body.glb",
+      "bytes": 28564,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__flange.tc70.6mm.glb",
+      "bytes": 26296,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__mechanisms.glb",
+      "bytes": 355976,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/stock__mount.sm40.foot.glb",
+      "bytes": 10060,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/structure__body_saddles.glb",
+      "bytes": 280424,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/structure__leg.glb",
+      "bytes": 699344,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/structure__mechanisms.glb",
+      "bytes": 1206800,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/structure__pelvis.glb",
+      "bytes": 229312,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/models/structure__structural_inspection.glb",
+      "bytes": 1208012,
+      "ext": ".glb",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/air__air.json",
+      "bytes": 2974,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/air__mechanisms.json",
+      "bytes": 2974,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__clamp_adapter.json",
+      "bytes": 125,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__elbow.json",
+      "bytes": 779,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__forearm.json",
+      "bytes": 504,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__mc110_adapter.json",
+      "bytes": 113,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__mechanisms.json",
+      "bytes": 4189,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__shoulder.json",
+      "bytes": 1059,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__sm40_adapter.json",
+      "bytes": 289,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__upper.json",
+      "bytes": 510,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/arm__wrist.json",
+      "bytes": 956,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/articulated__mechanisms.json",
+      "bytes": 1229,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/foundations__linear.json",
+      "bytes": 623,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/foundations__mechanisms.json",
+      "bytes": 2569,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/foundations__rotary.json",
+      "bytes": 332,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/foundations__scara_arm.json",
+      "bytes": 877,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/foundations__tooling.json",
+      "bytes": 805,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/humanoid__humanoid_receiver_study.json",
+      "bytes": 21672,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__antenna.json",
+      "bytes": 421,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__camera.json",
+      "bytes": 691,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__diagnostic.json",
+      "bytes": 357,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__face.json",
+      "bytes": 796,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__hand.json",
+      "bytes": 3772,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__lidar.json",
+      "bytes": 351,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/interaction__mechanisms.json",
+      "bytes": 6293,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/mantis__mechanisms.json",
+      "bytes": 43733,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__ball_tool.json",
+      "bytes": 413,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__cnc.json",
+      "bytes": 14002,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__cnc_clamp.json",
+      "bytes": 700,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__cnc_plate.json",
+      "bytes": 1421,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__cnc_relief.json",
+      "bytes": 14225,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__cnc_rotary.json",
+      "bytes": 20485,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__fdm.json",
+      "bytes": 14337,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__fdm_plate.json",
+      "bytes": 206,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__filament_spool.json",
+      "bytes": 2049,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__gantry.json",
+      "bytes": 3935,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__mechanisms.json",
+      "bytes": 6783,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__push_fitting.json",
+      "bytes": 381,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__rotary_fixture.json",
+      "bytes": 9194,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__spool_mount.json",
+      "bytes": 204,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/manufacturing__tube_support.json",
+      "bytes": 380,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/mobility__body.json",
+      "bytes": 396,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/mobility__mechanisms.json",
+      "bytes": 4733,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/mobility__tracks.json",
+      "bytes": 4362,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__arm_clamp.json",
+      "bytes": 6615,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__arm_hand.json",
+      "bytes": 9222,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__drone_clamp.json",
+      "bytes": 10152,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__drone_hand.json",
+      "bytes": 12792,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__mechanisms.json",
+      "bytes": 63559,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/payloads__rover_arm.json",
+      "bytes": 24578,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/platforms__mechanisms.json",
+      "bytes": 22664,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/platforms__rover.json",
+      "bytes": 15974,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/platforms__survey.json",
+      "bytes": 6641,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/process__extruder.json",
+      "bytes": 1930,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/process__mechanisms.json",
+      "bytes": 3860,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/process__spindle.json",
+      "bytes": 950,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/process__vacuum.json",
+      "bytes": 1014,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/public_packaging.json",
+      "bytes": 12391,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/quadruped__quadruped_receiver_study.json",
+      "bytes": 8361,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/rotors_air_air__air_air_rotors.json",
+      "bytes": 6382,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/rotors_payloads_v9_drone_clamp__payloads_v9_drone_clamp_rotors.json",
+      "bytes": 10152,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/rotors_payloads_v9_drone_hand__payloads_v9_drone_hand_rotors.json",
+      "bytes": 12792,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/rotors_platforms_v11_survey__platforms_v11_survey_rotors.json",
+      "bytes": 6641,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/source_manifest.json",
+      "bytes": 932725,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__actuator.sm40.pan.pilot.json",
+      "bytes": 109,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__actuator.sm40.pan.rotor.json",
+      "bytes": 110,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__actuator.sm40.tilt.axle.json",
+      "bytes": 109,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__actuator.sm40.tilt.cradle.json",
+      "bytes": 112,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__adapter.mc110.tc70.json",
+      "bytes": 105,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__bearing.tc70.pitch.collar.json",
+      "bytes": 112,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__bearing.tc70.pitch.housing.json",
+      "bytes": 113,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__bearing.tc70.pitch.insert.json",
+      "bytes": 112,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__bearing.tc70.pitch.spindle.json",
+      "bytes": 113,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__carrier.tc70.process.json",
+      "bytes": 107,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__carrier.tc70.quill.json",
+      "bytes": 105,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__carrier.tc70.wrist.json",
+      "bytes": 105,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__common.json",
+      "bytes": 1348,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__connector.power.14mm.json",
+      "bytes": 107,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__flange.mc110.body.json",
+      "bytes": 104,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__flange.tc70.6mm.json",
+      "bytes": 102,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__mechanisms.json",
+      "bytes": 1348,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/stock__mount.sm40.foot.json",
+      "bytes": 102,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/structure__body_saddles.json",
+      "bytes": 208,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/structure__leg.json",
+      "bytes": 1160,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/structure__mechanisms.json",
+      "bytes": 1614,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/structure__pelvis.json",
+      "bytes": 293,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/provenance/structure__structural_inspection.json",
+      "bytes": 1614,
+      "ext": ".json",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/068b4cb342de4836971db022.png",
+      "bytes": 2441802,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/07c59f572a2695059ced5893.png",
+      "bytes": 6686907,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/08ac2a855a3c47180993e7ca.png",
+      "bytes": 1845174,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/0f3801fddda2f54958575dc2.png",
+      "bytes": 1730695,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/125b7772460259097b58f84c.png",
+      "bytes": 2563883,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/15de8d812c9fe9737a5ab79c.png",
+      "bytes": 2995935,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/165eb83da8160d11fcc85f06.png",
+      "bytes": 2015502,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/17356c91e5f456daefa3eef2.png",
+      "bytes": 7695670,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/1a4a434d9a6d3d02288a31d2.png",
+      "bytes": 1358584,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/2359ebb4d84fff43f23d123c.png",
+      "bytes": 6290595,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/3c97f31e63cf053ea9e31739.png",
+      "bytes": 2076887,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/46a87254a08214e9c8bae22b.png",
+      "bytes": 1482042,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/541fdf0d459ace811d2c11bf.png",
+      "bytes": 1610242,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/5dfb65db370118c174f9bce7.png",
+      "bytes": 1166259,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/5fd60758e26699ebdd005fe0.png",
+      "bytes": 618728,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/71a16fbd2f3c7229503d94b8.png",
+      "bytes": 2510436,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/7236dd8bbc9e781714db73e3.png",
+      "bytes": 2897140,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/72feec464b98fa96ed792040.png",
+      "bytes": 345772,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/7dfc3ce89bc61d042a873639.png",
+      "bytes": 1012419,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/7e22cb2a1de70370f02225a9.png",
+      "bytes": 1147048,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/84f0672979b29acc69f23c41.png",
+      "bytes": 8341397,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/8b798c5f7a6b22a7ff564be1.png",
+      "bytes": 1705986,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/93d248c65621113fd25a20ad.png",
+      "bytes": 3529824,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/95c1be333f44d849cc28073b.png",
+      "bytes": 7059904,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/969afc4b2c986331f8741394.png",
+      "bytes": 901327,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/a31a717ac3aea1d1719c6e47.png",
+      "bytes": 9033709,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/a36cc67a58a5671a92a15ef4.png",
+      "bytes": 1962343,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/a3fb48a8e4f05974304d6c48.png",
+      "bytes": 633870,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/adfef757814f2bd550a04a34.png",
+      "bytes": 3907968,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/b08b524548a3d194e87b4a7a.png",
+      "bytes": 1404511,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/b51f4a35a198d3b9e0fd7429.png",
+      "bytes": 4431419,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/b634db86bdc5de8ef14c7b60.png",
+      "bytes": 8404383,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/bac73d2b980c7b82f1811e1d.png",
+      "bytes": 1304015,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/c0a2f4a5ec9d19e5a0dab54e.png",
+      "bytes": 31364,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/c340f9844109c9a4db11d940.png",
+      "bytes": 1184210,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/c8d695ff8ea18b36852258fd.png",
+      "bytes": 2005010,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/c9bbc03f0577f17d04ca0144.png",
+      "bytes": 1387744,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/d12a5e77600d9990c71bf45c.png",
+      "bytes": 1671345,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/d179e7dde648c191b8373475.png",
+      "bytes": 2286299,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/d2d8b8217e17bb6cb6cbd886.png",
+      "bytes": 1444427,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/d8a5bf8e086517e60c151c09.png",
+      "bytes": 874165,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/e2112300eae2ef1fee6e2c2d.png",
+      "bytes": 2661910,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/e3d7529e86c34a8132ba1db5.png",
+      "bytes": 7254929,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/e775e6e4c9773e7a1ad33dcf.png",
+      "bytes": 1436132,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/e86700d568c6a25f88e9302f.png",
+      "bytes": 1432039,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/f0264717b3d56f5b61772f60.png",
+      "bytes": 2003377,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/f11705a2d89fc709dfab9d4e.png",
+      "bytes": 773323,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/f27141f9d2a4c0cae73a27ca.png",
+      "bytes": 4306995,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/f778f6ecc2eb8b0bbe6982eb.png",
+      "bytes": 868743,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/f81e45088fdb6668cb5febd4.png",
+      "bytes": 5992594,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_base.png",
+      "bytes": 948981,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_fixed.png",
+      "bytes": 403847,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_mask.png",
+      "bytes": 566847,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_mount_base.png",
+      "bytes": 83118,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_mount_normal.png",
+      "bytes": 91841,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_mount_orm.png",
+      "bytes": 73429,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_normal.png",
+      "bytes": 2642756,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/feed_orm.png",
+      "bytes": 2295321,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/ffdc37983fc7ca48eaef1b47.png",
+      "bytes": 1607373,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/plates_base.png",
+      "bytes": 134551,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/plates_normal.png",
+      "bytes": 261932,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/plates_orm.png",
+      "bytes": 176957,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/rotary_workholding_base.png",
+      "bytes": 1799730,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/rotary_workholding_fixed.png",
+      "bytes": 1124699,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/rotary_workholding_mask.png",
+      "bytes": 648421,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/rotary_workholding_normal.png",
+      "bytes": 2340998,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "robotics/textures/rotary_workholding_orm.png",
+      "bytes": 1683470,
+      "ext": ".png",
+      "category": "robotics"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_concrete_rebar_chunk.glb",
+      "bytes": 7579452,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_concrete_rebar_chunk_preview.jpg",
+      "bytes": 20600,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_pile_building_collapse.glb",
+      "bytes": 16595132,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_pile_building_collapse_preview.jpg",
+      "bytes": 21608,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_pile_ruins.glb",
+      "bytes": 24796616,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_pile_ruins_preview.jpg",
+      "bytes": 25269,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_streetlight_lamp_light_street.glb",
+      "bytes": 10615500,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_destroyed_rubble_debris_streetlight_lamp_light_street_preview.jpg",
+      "bytes": 19149,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_scifi_cyberpunk_destroyed_rubble_debris_pile.glb",
+      "bytes": 12594560,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/apocalyptic_scifi_cyberpunk_destroyed_rubble_debris_pile_preview.jpg",
+      "bytes": 23172,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/cyberpunk_scifi_apocalyptic_burnt_destroyed_damaged_car.glb",
+      "bytes": 16608348,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/cyberpunk_scifi_apocalyptic_burnt_destroyed_damaged_car_preview.jpg",
+      "bytes": 24683,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/destroyed_apocalptic_burnt_derelict_damaged_car.glb",
+      "bytes": 17212456,
+      "ext": ".glb",
+      "category": "ruins"
+    },
+    {
+      "path": "ruins/destroyed_apocalptic_burnt_derelict_damaged_car_preview.jpg",
+      "bytes": 23276,
+      "ext": ".jpg",
+      "category": "ruins"
+    },
+    {
+      "path": "vehicles/bagger_288_bucketwheel_excavator_mining_extraction.glb",
+      "bytes": 26475984,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/bagger_288_bucketwheel_excavator_mining_extraction_preview.jpg",
+      "bytes": 26706,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/README.md",
+      "bytes": 2587,
+      "ext": ".md",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/SOURCES.md",
+      "bytes": 1164,
+      "ext": ".md",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/decals.json",
+      "bytes": 136,
+      "ext": ".json",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/helicopter.glb",
+      "bytes": 19813072,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/marks_left.png",
+      "bytes": 19785,
+      "ext": ".png",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/marks_right.png",
+      "bytes": 19129,
+      "ext": ".png",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/helicopter/skin_side.png",
+      "bytes": 74119,
+      "ext": ".png",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/inanna_tech_cyber_scifi_sumerian_retrofuturist_vehicle_car_dark.glb",
+      "bytes": 33047592,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/inanna_tech_cyber_scifi_sumerian_retrofuturist_vehicle_car_dark_preview.jpg",
+      "bytes": 22519,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/inanna_tech_cyber_scifi_sumerian_retrofuturist_vehicle_car_light.glb",
+      "bytes": 34564896,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/inanna_tech_cyber_scifi_sumerian_retrofuturist_vehicle_car_light_preview.jpg",
+      "bytes": 23648,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_blue_vehicle_generic.glb",
+      "bytes": 8505256,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_blue_vehicle_generic_preview.jpg",
+      "bytes": 22585,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_green_vehicle_generic.glb",
+      "bytes": 8314844,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_green_vehicle_generic_preview.jpg",
+      "bytes": 20766,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_grey_vehicle_generic.glb",
+      "bytes": 8527516,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_grey_vehicle_generic_preview.jpg",
+      "bytes": 21744,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_red_vehicle_generic.glb",
+      "bytes": 7880464,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/modern_sedan_car_red_vehicle_generic_preview.jpg",
+      "bytes": 21986,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/oil_fluid_drilling_rig_excavator_mining_extraction_industrial_platform.glb",
+      "bytes": 55052284,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/oil_fluid_drilling_rig_excavator_mining_extraction_industrial_platform_preview.jpg",
+      "bytes": 23138,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifi_cyberpunk_tank_military_artillery_apc_gun_weapon_animated.glb",
+      "bytes": 48753620,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifi_cyberpunk_tank_military_artillery_apc_gun_weapon_animated_preview.jpg",
+      "bytes": 21930,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_blue_no_interior.glb",
+      "bytes": 20172116,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_blue_no_interior_preview.jpg",
+      "bytes": 23507,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_green_no_interior.glb",
+      "bytes": 20106888,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_green_no_interior_preview.jpg",
+      "bytes": 22803,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_purple_no_interior.glb",
+      "bytes": 20134204,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_purple_no_interior_preview.jpg",
+      "bytes": 23486,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_red.glb",
+      "bytes": 20197748,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_red_preview.jpg",
+      "bytes": 22082,
+      "ext": ".jpg",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_yellow_no_interior.glb",
+      "bytes": 20045240,
+      "ext": ".glb",
+      "category": "vehicles"
+    },
+    {
+      "path": "vehicles/scifihovercar_lambo_yellow_no_interior_preview.jpg",
+      "bytes": 23103,
+      "ext": ".jpg",
+      "category": "vehicles"
+    }
+  ]
+}

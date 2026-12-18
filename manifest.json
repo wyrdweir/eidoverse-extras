@@ -1,0 +1,57 @@
+{
+  "schema": 2,
+  "name": "eidoverse-extras",
+  "description": "Asset library and runtime world extensions for eidoverse-worlds",
+  "domains": {
+    "animations": {
+      "manifest": "assets/animations/manifest.json",
+      "count": 68,
+      "bytes": 150418758,
+      "description": "VRMA humanoid locomotion, sitting, gesture, and emote clips"
+    },
+    "audio": {
+      "manifest": "assets/audio/manifest.json",
+      "count": 23,
+      "bytes": 5013983,
+      "description": "Sound effects and ambience (ambient/, books/, weather/)"
+    },
+    "avatars": {
+      "manifest": "assets/avatars/manifest.json",
+      "count": 15,
+      "bytes": 167680510,
+      "description": "VRM avatars and preview thumbnails"
+    },
+    "fonts": {
+      "manifest": "assets/fonts/manifest.json",
+      "count": 34,
+      "bytes": 4596685,
+      "description": "TrueType fonts and OFL license texts"
+    },
+    "models": {
+      "manifest": "assets/models/manifest.json",
+      "count": 591,
+      "bytes": 1674578758,
+      "description": "Standalone 3D GLB props, vehicles, rooms, creatures, and kits grouped by theme"
+    },
+    "sets": {
+      "manifest": "assets/sets/manifest.json",
+      "count": 60,
+      "bytes": 80094950,
+      "description": "Multi-part scene assemblies and layout JSONs (corner, funeral, ocean)"
+    },
+    "textures": {
+      "manifest": "assets/textures/manifest.json",
+      "count": 146,
+      "bytes": 62515394,
+      "description": "Shared 2D textures and environment maps (foliage/, particles/, sky/)"
+    }
+  },
+  "extensions": {
+    "manifest": "extensions/manifest.json",
+    "packages": [
+      "sky",
+      "terrain",
+      "weather"
+    ]
+  }
+}

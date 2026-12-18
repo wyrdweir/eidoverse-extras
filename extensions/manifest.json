@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "domain": "extensions",
+  "root": "extensions",
+  "description": "Runtime world extensions (sky, terrain, weather) consumed by eidoverse-worlds",
+  "packages": {
+    "sky": {
+      "entry": "sky/sky_worlds.js",
+      "system": "sky/sky_system.js",
+      "modules": [
+        "sky/asteroid_moon.js",
+        "sky/cloud_spatial.js",
+        "sky/redgiant.js",
+        "sky/ringworld.js"
+      ],
+      "checks": [
+        "sky/fxc_fold_check.mjs"
+      ],
+      "assets": [
+        "../assets/textures/sky",
+        "../assets/audio/weather"
+      ]
+    },
+    "terrain": {
+      "entry": "terrain/terrain.js",
+      "assets": [
+        "../assets/textures/foliage"
+      ]
+    },
+    "weather": {
+      "entry": "weather/weather_system.js",
+      "audio": "weather/weather_audio.js",
+      "checks": [
+        "weather/weather_ground_test.mjs"
+      ],
+      "assets": [
+        "../assets/audio/weather",
+        "../assets/textures/sky/rain_streak.png"
+      ]
+    }
+  }
+}

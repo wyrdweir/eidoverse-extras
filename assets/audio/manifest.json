@@ -1,0 +1,153 @@
+{
+  "schema": 2,
+  "domain": "audio",
+  "root": "assets/audio",
+  "description": "Sound effects and ambience (ambient/, books/, weather/)",
+  "count": 23,
+  "bytes": 5013983,
+  "categories": [
+    "ambient",
+    "books",
+    "weather"
+  ],
+  "files": [
+    {
+      "path": "ambient/cactus_wren_call_clip_synced.wav",
+      "bytes": 212148,
+      "ext": ".wav",
+      "category": "ambient"
+    },
+    {
+      "path": "ambient/crow_caw_clip_synced.wav",
+      "bytes": 141164,
+      "ext": ".wav",
+      "category": "ambient"
+    },
+    {
+      "path": "ambient/crow_caw_says_claude.wav",
+      "bytes": 34598,
+      "ext": ".wav",
+      "category": "ambient"
+    },
+    {
+      "path": "ambient/crow_caw_single.wav",
+      "bytes": 26504,
+      "ext": ".wav",
+      "category": "ambient"
+    },
+    {
+      "path": "books/SOURCES.md",
+      "bytes": 1908,
+      "ext": ".md",
+      "category": "books"
+    },
+    {
+      "path": "books/page_close.wav",
+      "bytes": 83868,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_close_alt.wav",
+      "bytes": 75048,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_fan.wav",
+      "bytes": 127968,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_fan_alt.wav",
+      "bytes": 92688,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_open.wav",
+      "bytes": 154428,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_open_alt.wav",
+      "bytes": 54762,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_turn.wav",
+      "bytes": 48588,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "books/page_turn_alt.wav",
+      "bytes": 51234,
+      "ext": ".wav",
+      "category": "books"
+    },
+    {
+      "path": "weather/rain_desert_loop.ogg",
+      "bytes": 806290,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_close_01.ogg",
+      "bytes": 219634,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_close_02.ogg",
+      "bytes": 168294,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_close_03.ogg",
+      "bytes": 107739,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_distant_01.ogg",
+      "bytes": 145425,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_distant_02.ogg",
+      "bytes": 99563,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_distant_03.ogg",
+      "bytes": 58000,
+      "ext": ".ogg",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_explosive_01.wav",
+      "bytes": 768044,
+      "ext": ".wav",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_explosive_02.wav",
+      "bytes": 768044,
+      "ext": ".wav",
+      "category": "weather"
+    },
+    {
+      "path": "weather/thunder_explosive_03.wav",
+      "bytes": 768044,
+      "ext": ".wav",
+      "category": "weather"
+    }
+  ]
+}
