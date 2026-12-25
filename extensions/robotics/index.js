@@ -7,7 +7,7 @@ import { prepareMaterials } from "./materials.js";
 import { installMotion } from "./motion.js";
 import { installFilament } from "./filament.js";
 export { createPTFETube, serviceLoop } from "./filament.js";
-export const assetRoot = new URL("../assets/robotics/", import.meta.url);
+export const assetRoot = new URL("../../assets/models/robotics/", import.meta.url);
 export const vector = ([x, y, z]) => new T.Vector3(x, z, -y);
 export const toAuthoring = ([x, y, z]) => [x, -z, y];
 const templates = new Map();

@@ -29,8 +29,8 @@
     },
     "models": {
       "manifest": "assets/models/manifest.json",
-      "count": 591,
-      "bytes": 1674578758,
+      "count": 593,
+      "bytes": 1674892676,
       "description": "Standalone 3D GLB props, vehicles, rooms, creatures, and kits grouped by theme"
     },
     "sets": {
@@ -49,8 +49,14 @@
   "extensions": {
     "manifest": "extensions/manifest.json",
     "packages": [
+      "books",
+      "effects_tsl",
+      "robotics",
+      "scene",
+      "sims",
       "sky",
       "terrain",
+      "vegetation",
       "weather"
     ]
   }

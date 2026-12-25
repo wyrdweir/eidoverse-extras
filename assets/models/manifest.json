@@ -3,8 +3,8 @@
   "domain": "models",
   "root": "assets/models",
   "description": "Standalone 3D GLB props, vehicles, rooms, creatures, and kits grouped by theme",
-  "count": 591,
-  "bytes": 1674578758,
+  "count": 593,
+  "bytes": 1674892676,
   "categories": [
     "architecture",
     "books",
@@ -251,6 +251,18 @@
       "category": "books"
     },
     {
+      "path": "books/materials/SOURCES.md",
+      "bytes": 414,
+      "ext": ".md",
+      "category": "books"
+    },
+    {
+      "path": "books/materials/cloth_tone.jpg",
+      "bytes": 314856,
+      "ext": ".jpg",
+      "category": "books"
+    },
+    {
       "path": "books/simulacra_and_simulators_book_janus_repligate_crimson_bookcloth_hardcover_readable_pages.glb",
       "bytes": 11753188,
       "ext": ".glb",
@@ -360,7 +372,7 @@
     },
     {
       "path": "books/template/README.md",
-      "bytes": 5605,
+      "bytes": 4253,
       "ext": ".md",
       "category": "books"
     },

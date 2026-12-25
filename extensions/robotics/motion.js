@@ -189,7 +189,7 @@ export async function installMotion(robot) {
     return robot;
   };
   const interaction = await json(
-    new URL("../assets/robotics/metadata/interaction.json", import.meta.url),
+    new URL("../../assets/models/robotics/metadata/interaction.json", import.meta.url),
   );
   if (report.novel) {
     for (const [n, rows] of Object.entries(report.novel.nominal_matrices)) {
@@ -392,7 +392,7 @@ export async function installMotion(robot) {
       robot.entry.family === "quadruped",
       await json(
         new URL(
-          "../assets/robotics/metadata/" + robot.entry.family + "_running.json",
+          "../../assets/models/robotics/metadata/" + robot.entry.family + "_running.json",
           import.meta.url,
         ),
       ),

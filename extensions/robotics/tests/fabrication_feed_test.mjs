@@ -337,7 +337,7 @@ Deno.test("authored build surfaces share one rectangular atlas and preserve proc
   ) {
     const path = cat.models["manufacturing/" + name].path;
     const bytes = await Deno.readFile(
-      new URL("../../assets/robotics/" + path, import.meta.url),
+      new URL("../../../assets/models/robotics/" + path, import.meta.url),
     );
     const size = new DataView(bytes.buffer, bytes.byteOffset).getUint32(
       12,
