@@ -28,6 +28,7 @@ eidoverse-extras/
 ├── tools/                    # Standalone asset scripts + archived upstream video pipeline
 │   ├── build-manifest.ts     #   Generates per-domain manifests + lightweight root index
 │   ├── bake-seat-clip.ts     #   Bakes humanoid VRMA sitting clips
+│   ├── strip-animations.ts   #   Takes out data in a .vrma that nothing reads (run it on a new clip)
 │   ├── make-bighead-vrm.ts   #   Generates test/stylized VRM variants
 │   └── video-pipeline/       #   Upstream video-production scripts, modules, voicebox, synthkit, dlss5nr
 ├── docs/                     # Asset catalog & extension guides

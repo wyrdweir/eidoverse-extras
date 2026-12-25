@@ -10,6 +10,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
+import { stripped } from "./strip-animations.ts";
 
 const deltaArg = process.argv.find((a) => a.startsWith("--delta="));
 const DELTA = deltaArg ? Number(deltaArg.slice("--delta=".length)) : 0.409;
@@ -20,9 +21,9 @@ const SRC = srcIdx >= 0 ? process.argv[srcIdx + 1] : null;
 
 // Exact upstream bytes Δ was derived against, and the expected lowered output hash:
 const EXPECT_SRC = "c5f1828ffb222875f1ef1201189f032d22984ece24cc12122e7e450977dcb3e1";
-const EXPECT_OUT = "ea31ca53057f3302b6103f323dbcf47c0220d2a9742039ae150c45674ca47456";
+const EXPECT_OUT = "e5bc31dd731b8d1e5fec7c28297e23d4f8ad97303a518e092a6e7cc27d56abc0";
 
-const REL = "eidoverse/assets/animations/sitting_normal_chair.vrma";
+const REL = "assets/animations/sitting_normal_chair.vrma";
 const ROOT = join(import.meta.dir, "..");
 const OUT = join(ROOT, REL);
 
@@ -72,7 +73,7 @@ if (srcSha !== EXPECT_SRC) {
   process.exit(1);
 }
 
-const out = bake(src);
+const out = stripped(bake(src));
 const outSha = sha(out);
 
 if (process.argv.includes("--check")) {
