@@ -17,19 +17,9 @@ const ROOT = join(import.meta.dir, "..");
 const CHECK = process.argv.includes("--check");
 const OUT = join(ROOT, "moved.json");
 
-const ASSET_EXT = /\.(glb|vrm|vrma|js|png|jpe?g|webp|ogg|mp3|wav|m4a|ttf|otf|woff2?|json|hdr|exr|ktx2|bin|svg|mp4|webm)$/i;
+const ASSET_EXT = /\.(glb|vrm|vrma|js|mjs|py|md|txt|png|jpe?g|webp|ogg|mp3|wav|m4a|ttf|otf|woff2?|json|hdr|exr|ktx2|bin|svg|mp4|webm)$/i;
 const CORE_ASSET_EXT = /\.(glb|vrm|vrma|png|jpe?g|webp|ogg|mp3|wav|m4a|ttf|otf|woff2?|hdr|exr|ktx2|bin|svg|mp4|webm)$/i;
-const RUNTIME_EXT_JS = new Set([
-  "sky_system.js",
-  "sky_worlds.js",
-  "weather_system.js",
-  "weather_audio.js",
-  "terrain.js",
-  "asteroid_moon.js",
-  "cloud_spatial.js",
-  "redgiant.js",
-  "ringworld.js",
-]);
+const SKIP_PREFIXES = ["eidoverse/bestiary/"];
 
 function gitBlobSha(buf: Buffer): string {
   return createHash("sha1").update(`blob ${buf.length}\0`).update(buf).digest("hex");
@@ -68,7 +58,9 @@ function lsTree(ref: string): { sha: string; path: string }[] {
     if (tab < 0) continue;
     const meta = line.slice(0, tab).split(" ");
     const p = line.slice(tab + 1);
-    if (p.startsWith("eidoverse/") && ASSET_EXT.test(p)) {
+    if (!p.startsWith("eidoverse/")) continue;
+    if (SKIP_PREFIXES.some((pre) => p.startsWith(pre))) continue;
+    if (ASSET_EXT.test(p) || p.includes("/vendor/")) {
       out.push({ sha: meta[2], path: p });
     }
   }
@@ -82,10 +74,10 @@ function pickCandidate(oldPath: string, candidates: string[]): string {
   return [...pool].sort((a, b) => a.length - b.length || a.localeCompare(b))[0];
 }
 
-// 1. Index all files in assets/ and extensions/ by git blob SHA-1 and basename.
+// 1. Index all files in assets/ and extensions/ by git blob SHA-1, legacy extension subpath, and basename.
 const extrasFiles = [...walkFiles(join(ROOT, "assets")), ...walkFiles(join(ROOT, "extensions"))];
 const bySha = new Map<string, string[]>();
-const extJsByBase = new Map<string, string>();
+const extByLegacy = new Map<string, string>();
 const assetByBase = new Map<string, string[]>();
 const jsonByBase = new Map<string, string[]>();
 
@@ -96,8 +88,20 @@ for (const rel of extrasFiles) {
   if (!list) bySha.set(sha, (list = []));
   list.push(rel);
   const b = basename(rel);
-  if (rel.startsWith("extensions/") && rel.endsWith(".js")) {
-    if (!extJsByBase.has(b)) extJsByBase.set(b, rel);
+  if (rel.startsWith("extensions/")) {
+    const sub = rel.slice("extensions/".length);
+    if (sub.startsWith("effects_tsl/vendor/")) {
+      extByLegacy.set(`eidoverse/${sub.slice("effects_tsl/".length)}`, rel);
+    } else if (sub.startsWith("effects_tsl/")) {
+      extByLegacy.set(`eidoverse/${sub}`, rel);
+    } else if (sub.startsWith("robotics/vendor/")) {
+      extByLegacy.set(`eidoverse/${sub}`, rel);
+    } else if (sub.startsWith("robotics/")) {
+      extByLegacy.set(`eidoverse/${sub}`, rel);
+      extByLegacy.set(`eidoverse/${b}`, rel);
+    } else if (!sub.includes("/") || sub.split("/").length === 2) {
+      if (!extByLegacy.has(`eidoverse/${b}`)) extByLegacy.set(`eidoverse/${b}`, rel);
+    }
   }
   if (rel.startsWith("assets/")) {
     let al = assetByBase.get(b);
@@ -111,8 +115,8 @@ for (const rel of extrasFiles) {
   }
 }
 
-// 2. Read historical trees: prod-serving first (takes precedence on conflict), then 9acc152.
-const REFS = ["anima-video/prod-serving", "9acc152"] as const;
+// 2. Read historical trees: prod-serving first (takes precedence on conflict), then 9acc152, then skye/main.
+const REFS = ["anima-video/prod-serving", "9acc152", "skye/main"] as const;
 const mapped = new Map<string, string>();
 const unmappedByRef: Record<string, string[]> = {};
 const refEntries = new Map<string, { sha: string; path: string }[]>();
@@ -128,16 +132,20 @@ for (const ref of REFS) {
       mapped.set(oldPath, pickCandidate(oldPath, shaHits));
       continue;
     }
-    const base = basename(oldPath);
-    if (RUNTIME_EXT_JS.has(base) && extJsByBase.has(base) && oldPath === `eidoverse/${base}`) {
-      mapped.set(oldPath, extJsByBase.get(base)!);
+    if (extByLegacy.has(oldPath)) {
+      mapped.set(oldPath, extByLegacy.get(oldPath)!);
       continue;
     }
+    const base = basename(oldPath);
     // Intentionally updated/rebaked assets (e.g. sitting_normal_chair.vrma, claude_suit.vrm)
     if (oldPath.startsWith("eidoverse/assets/")) {
       const aHits = assetByBase.get(base);
       if (aHits && aHits.length === 1) {
         mapped.set(oldPath, aHits[0]);
+        continue;
+      }
+      if (oldPath === "eidoverse/assets/book_template/README.md") {
+        mapped.set(oldPath, "assets/models/books/template/README.md");
         continue;
       }
     }

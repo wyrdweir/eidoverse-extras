@@ -2,8 +2,150 @@
   "schema": 2,
   "domain": "extensions",
   "root": "extensions",
-  "description": "Runtime world extensions (sky, terrain, weather) consumed by eidoverse-worlds",
+  "description": "Runtime world extensions (books, effects_tsl, robotics, scene, sims, sky, terrain, vegetation, weather) consumed by eidoverse-worlds",
   "packages": {
+    "books": {
+      "entry": "books/book.js",
+      "core": "books/book_core.js",
+      "tools": [
+        "books/book_pdf.py",
+        "books/book_sounds.py"
+      ],
+      "checks": [
+        "books/book_test.mjs"
+      ],
+      "assets": [
+        "../assets/models/books",
+        "../assets/audio/books"
+      ]
+    },
+    "effects_tsl": {
+      "modules": [
+        "effects_tsl/aeropittura.js",
+        "effects_tsl/after_image.js",
+        "effects_tsl/anamorphic_flare.js",
+        "effects_tsl/bleach_bypass.js",
+        "effects_tsl/blueprint.js",
+        "effects_tsl/box_blur.js",
+        "effects_tsl/bw_halftone.js",
+        "effects_tsl/chromatic_aberration_alpha.js",
+        "effects_tsl/cross_hatch.js",
+        "effects_tsl/crt.js",
+        "effects_tsl/custom_effects_deno.js",
+        "effects_tsl/depth_fog.js",
+        "effects_tsl/dithering.js",
+        "effects_tsl/era_looks.js",
+        "effects_tsl/focus_blur.js",
+        "effects_tsl/full_toon.js",
+        "effects_tsl/glitch_bars.js",
+        "effects_tsl/godrays.js",
+        "effects_tsl/hash_blur.js",
+        "effects_tsl/jitter.js",
+        "effects_tsl/kaleidoscope.js",
+        "effects_tsl/lensflare.js",
+        "effects_tsl/melt.js",
+        "effects_tsl/neon_edges.js",
+        "effects_tsl/nuclear_explosion.js",
+        "effects_tsl/old_bw_film.js",
+        "effects_tsl/radial_blur.js",
+        "effects_tsl/rain_on_camera.js",
+        "effects_tsl/retro_wireframe.js",
+        "effects_tsl/rgb_shift.js",
+        "effects_tsl/sepia.js",
+        "effects_tsl/underwater.js",
+        "effects_tsl/vendor/n8ao/BlueNoise.js",
+        "effects_tsl/vendor/n8ao/N8AONode.js",
+        "effects_tsl/vendor/n8ao/NeuralDenoise.js",
+        "effects_tsl/vendor/n8ao/createN8AOScenePass.js",
+        "effects_tsl/vendor/n8ao/index.js",
+        "effects_tsl/vendor/n8ao/math.js",
+        "effects_tsl/vhs_tape.js",
+        "effects_tsl/wavy.js"
+      ]
+    },
+    "robotics": {
+      "entry": "robotics/robotics_kit.js",
+      "modules": [
+        "robotics/cutter_nodes.js",
+        "robotics/cutter_sweep.js",
+        "robotics/cutting.js",
+        "robotics/fab_sim.js",
+        "robotics/fabrication.js",
+        "robotics/feed_path.js",
+        "robotics/filament.js",
+        "robotics/filament_path.js",
+        "robotics/grasp.js",
+        "robotics/index.js",
+        "robotics/io.js",
+        "robotics/manufacturing_samples.js",
+        "robotics/materials.js",
+        "robotics/mech_parts.js",
+        "robotics/mesh_slices.js",
+        "robotics/motion.js",
+        "robotics/relief.js",
+        "robotics/robot_body.js",
+        "robotics/robot_controller.js",
+        "robotics/robot_debug.js",
+        "robotics/robot_memory.js",
+        "robotics/robot_planner.js",
+        "robotics/robot_sensors.js",
+        "robotics/rotary.js",
+        "robotics/rotary_mesh.js",
+        "robotics/rotary_path.js",
+        "robotics/rotary_removal.js",
+        "robotics/rotary_setup.js",
+        "robotics/rotary_stock.js",
+        "robotics/running.js",
+        "robotics/scara.js",
+        "robotics/serial_arm.js",
+        "robotics/source_geometry.js",
+        "robotics/studio.js",
+        "robotics/vendor/polygon-clipping/index.js"
+      ],
+      "assets": [
+        "../assets/models/robotics"
+      ]
+    },
+    "scene": {
+      "modules": [
+        "scene/audit_core.js",
+        "scene/camera_safety.js",
+        "scene/character_controller.js",
+        "scene/clippy.js",
+        "scene/creature_builder.js",
+        "scene/creature_realist.js",
+        "scene/creature_specimen.js",
+        "scene/foot_ik.js",
+        "scene/iso_field.js",
+        "scene/loft.js",
+        "scene/model_kit.js",
+        "scene/parallax_material.js",
+        "scene/parallax_occlusion.js",
+        "scene/procedural_materials.js",
+        "scene/rhombic_dodecahedron.js",
+        "scene/scene_placement.js",
+        "scene/screen.js",
+        "scene/sdf_raymarch_loader.js",
+        "scene/seedthree_api.js",
+        "scene/surface_layers.js",
+        "scene/text_3d.js"
+      ],
+      "checks": [
+        "scene/audit_core_test.mjs"
+      ]
+    },
+    "sims": {
+      "modules": [
+        "sims/cloth_sim.js",
+        "sims/fluid_grid.js",
+        "sims/fluid_sim.js",
+        "sims/fluid_swe.js",
+        "sims/fluid_water.js",
+        "sims/particle_morph.js",
+        "sims/particles.js",
+        "sims/tsl_curl_noise.js"
+      ]
+    },
     "sky": {
       "entry": "sky/sky_worlds.js",
       "system": "sky/sky_system.js",
@@ -23,6 +165,22 @@
     },
     "terrain": {
       "entry": "terrain/terrain.js",
+      "modules": [
+        "terrain/terrain_base.js"
+      ],
+      "assets": [
+        "../assets/textures/foliage"
+      ]
+    },
+    "vegetation": {
+      "entry": "vegetation/vegetation.js",
+      "loader": "vegetation/vegetation_loader.js",
+      "modules": [
+        "vegetation/vegetation_corn_gen.js",
+        "vegetation/vegetation_daisy_gen.js",
+        "vegetation/vegetation_shrub_gen.js",
+        "vegetation/vegetation_sunflower_gen.js"
+      ],
       "assets": [
         "../assets/textures/foliage"
       ]

@@ -72,12 +72,39 @@ for (const d of ASSET_DOMAINS) {
 }
 
 // Runtime JS extensions manifest
+const listExt = (subdir: string, exts = /\.(js|mjs|py)$/i) =>
+  walk(join(ROOT, "extensions", subdir), join(ROOT, "extensions"))
+    .filter((f) => exts.test(f.path))
+    .map((f) => f.path);
+
 const extManifest = {
   schema: 2,
   domain: "extensions",
   root: "extensions",
-  description: "Runtime world extensions (sky, terrain, weather) consumed by eidoverse-worlds",
+  description: "Runtime world extensions (books, effects_tsl, robotics, scene, sims, sky, terrain, vegetation, weather) consumed by eidoverse-worlds",
   packages: {
+    books: {
+      entry: "books/book.js",
+      core: "books/book_core.js",
+      tools: ["books/book_pdf.py", "books/book_sounds.py"],
+      checks: ["books/book_test.mjs"],
+      assets: ["../assets/models/books", "../assets/audio/books"],
+    },
+    effects_tsl: {
+      modules: listExt("effects_tsl", /\.js$/i),
+    },
+    robotics: {
+      entry: "robotics/robotics_kit.js",
+      modules: listExt("robotics", /\.js$/i).filter((p) => p !== "robotics/robotics_kit.js"),
+      assets: ["../assets/models/robotics"],
+    },
+    scene: {
+      modules: listExt("scene", /\.js$/i),
+      checks: listExt("scene", /\.mjs$/i),
+    },
+    sims: {
+      modules: listExt("sims", /\.js$/i),
+    },
     sky: {
       entry: "sky/sky_worlds.js",
       system: "sky/sky_system.js",
@@ -92,6 +119,15 @@ const extManifest = {
     },
     terrain: {
       entry: "terrain/terrain.js",
+      modules: ["terrain/terrain_base.js"],
+      assets: ["../assets/textures/foliage"],
+    },
+    vegetation: {
+      entry: "vegetation/vegetation.js",
+      loader: "vegetation/vegetation_loader.js",
+      modules: listExt("vegetation", /\.js$/i).filter(
+        (p) => p !== "vegetation/vegetation.js" && p !== "vegetation/vegetation_loader.js",
+      ),
       assets: ["../assets/textures/foliage"],
     },
     weather: {
