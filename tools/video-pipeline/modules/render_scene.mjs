@@ -42,7 +42,7 @@ import {
 import {
     buildInventory, mapDeclarations, coverageRecords, createLedger,
     digestFromLedger, snapshotPolicy,
-} from './audit_core.js';
+} from '../../../extensions/scene/audit_core.js';
 const __ledger = createLedger();
 const __runId = `${Deno.args[0] || 'inline'}@${new Date().toISOString()}`;
 let __lastRendered = { scene: null, camera: null };   // renderer-call capture (fallback evidence only)
@@ -189,14 +189,14 @@ globalThis.b64toArrayBuffer = (input) => {
 // a fixed `placeRelativeTo` alias that no longer ignores obj's own bbox.
 // See `eidoverse/scene_placement.js` for the full API + caveats.
 {
-    const { installScenePlacement } = await import('./scene_placement.js');
+    const { installScenePlacement } = await import('../../../extensions/scene/scene_placement.js');
     installScenePlacement(THREE);
 }
 
 // Silhouette Parallax Occlusion Mapping material factory
 // (globalThis.createParallaxMaterial). See eidoverse/parallax_material.js.
 {
-    const { installParallaxMaterial } = await import('./parallax_material.js');
+    const { installParallaxMaterial } = await import('../../../extensions/scene/parallax_material.js');
     installParallaxMaterial(THREE);
 }
 
@@ -2108,7 +2108,7 @@ async function applyAutoEnhanceTSL(renderer, scene, camera) {
         const _aop = globalThis._aoParams || {};
         if (_aop.enabled !== false) {
             try {
-                const { N8AONode } = await import('./vendor/n8ao/N8AONode.js');
+                const { N8AONode } = await import('../../../extensions/effects_tsl/vendor/n8ao/N8AONode.js');
                 const n8ao = new N8AONode({
                     beautyNode: sceneColor, beautyTexture: scenePass.getTexture('output'),
                     depthNode: sceneDepth, depthTexture: scenePass.getTexture('depth'),

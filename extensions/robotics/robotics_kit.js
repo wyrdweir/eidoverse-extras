@@ -3,10 +3,9 @@
   let api;
   const ready = () =>
     api ??= import(
-      new URL(
-        "robotics/index.js",
-        g.EIDOVERSE_DIR || new URL("./eidoverse/", location.href),
-      ).href
+      g.EIDOVERSE_DIR
+        ? new URL("robotics/index.js", g.EIDOVERSE_DIR).href
+        : new URL("extensions/robotics/index.js", location.href).href
     );
   g.RoboticsKit = {
     version: 1,
