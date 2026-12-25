@@ -6,7 +6,7 @@
     "animations": {
       "manifest": "assets/animations/manifest.json",
       "count": 68,
-      "bytes": 150418758,
+      "bytes": 94129870,
       "description": "VRMA humanoid locomotion, sitting, gesture, and emote clips"
     },
     "audio": {
